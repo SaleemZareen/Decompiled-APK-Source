@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:orientation="vertical"
+        android:id="@+id/ll_main"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="@dimen/marginFive"
+        android:weightSum="3">
+        <View
+            android:id="@+id/view"
+            android:background="@color/colorPrimaryDark"
+            android:visibility="gone"
+            android:layout_width="2dp"
+            android:layout_height="match_parent"/>
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toRightOf="@+id/view">
+            <ImageView
+                android:layout_gravity="center"
+                android:id="@+id/iv_add"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:src="@drawable/ic_add_black_24dp"
+                android:tint="@color/hk_black"
+                android:layout_weight="1.5"/>
+            <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                android:textSize="12sp"
+                android:textColor="@color/hk_black"
+                android:layout_gravity="center_vertical"
+                android:id="@+id/tv_account_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/marginFive"
+                android:text="Bank Al Habib"
+                android:maxLines="1"
+                android:layout_centerVertical="true"/>
+            <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                android:textSize="11sp"
+                android:textColor="@color/colorPrimaryDark"
+                android:id="@+id/tv_account_amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/marginFive"
+                android:text="PKR 900,000,000,000"
+                android:maxLines="2"
+                android:layout_below="@+id/tv_account_name"/>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

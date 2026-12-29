@@ -1,0 +1,21 @@
+package com.bumptech.glide.load.n.h;
+
+import com.bumptech.glide.load.engine.u;
+import com.bumptech.glide.load.h;
+
+/* JADX INFO: compiled from: UnitTranscoder.java */
+/* JADX INFO: loaded from: classes.dex */
+public class g<Z> implements e<Z, Z> {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static final g<?> f3559a = new g<>();
+
+    public static <Z> e<Z, Z> b() {
+        return f3559a;
+    }
+
+    @Override // com.bumptech.glide.load.n.h.e
+    public u<Z> a(u<Z> uVar, h hVar) {
+        return uVar;
+    }
+}

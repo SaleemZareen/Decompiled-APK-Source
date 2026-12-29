@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group
+        android:id="@+id/group_1"
+        android:checkableBehavior="single">
+        <item
+            android:icon="@drawable/account"
+            android:id="@+id/account_reports"
+            android:orderInCategory="100"
+            android:title="Accounts"/>
+        <item
+            android:icon="@drawable/catergories"
+            android:id="@+id/category"
+            android:orderInCategory="200"
+            android:title="Category"/>
+        <item
+            android:icon="@drawable/flyers"
+            android:id="@+id/flyer"
+            android:visible="false"
+            android:title="Flyers"/>
+        <item
+            android:icon="@drawable/deals"
+            android:id="@+id/deal"
+            android:visible="false"
+            android:title="Deals and Offer"/>
+        <item
+            android:icon="@drawable/reminder"
+            android:id="@+id/reminder"
+            android:orderInCategory="300"
+            android:title="Reminder"/>
+        <item
+            android:icon="@drawable/travel_mode"
+            android:id="@+id/travel"
+            android:orderInCategory="400"
+            android:title="Travel Mode"
+            app:actionLayout="@layout/toggle"/>
+        <item
+            android:icon="@drawable/notification"
+            android:id="@+id/notifications"
+            android:orderInCategory="500"
+            android:title="Notifications"
+            app:actionLayout="@layout/layout_counter"/>
+        <item
+            android:icon="@drawable/investments"
+            android:id="@+id/investment"
+            android:orderInCategory="600"
+            android:title="Investment"
+            app:actionLayout="@layout/layout_dropdown"/>
+    </group>
+    <group android:id="@+id/group_2"/>
+    <group
+        android:id="@+id/group2"
+        android:checkableBehavior="single">
+        <item
+            android:icon="@drawable/invite"
+            android:id="@+id/share"
+            android:orderInCategory="700"
+            android:title="Invite Friends &amp; Family"/>
+        <item
+            android:icon="@drawable/settings"
+            android:id="@+id/settings"
+            android:orderInCategory="800"
+            android:title="Settings"/>
+    </group>
+    <group
+        android:id="@+id/group3"
+        android:checkableBehavior="single">
+        <item
+            android:icon="@drawable/about"
+            android:id="@+id/about"
+            android:orderInCategory="900"
+            android:title="About"/>
+        <item
+            android:icon="@drawable/help"
+            android:id="@+id/help"
+            android:orderInCategory="1000"
+            android:title="Help"/>
+    </group>
+    <item
+        android:id="@+id/customer_id"
+        android:orderInCategory="2000"
+        android:title="Help"/>
+    <item
+        android:id="@+id/menu_privacy_policy"
+        android:orderInCategory="3000"
+        android:title="@string/link"/>
+</menu>

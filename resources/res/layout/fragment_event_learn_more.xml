@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/background_color"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/btn_add_event">
+        <ImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/iv_place_holder"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/event_learn_more"
+            android:scaleType="fitXY"
+            android:layout_centerInParent="true"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+            android:gravity="center"
+            android:id="@+id/tv_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Events help you in combining your transacation under an event"
+            android:layout_below="@+id/iv_place_holder"
+            android:layout_centerHorizontal="true"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textColor="@color/hk_grey"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/tv_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="People usually create event for:"
+            android:layout_below="@+id/tv_desc"
+            android:layout_centerHorizontal="true"/>
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/rv_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_heading"
+            android:layout_centerHorizontal="true"/>
+    </LinearLayout>
+    <com.jbs.hk.c.components.GradientButton
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/btn_add_event"
+        android:paddingTop="@dimen/marginFifteen"
+        android:paddingBottom="@dimen/marginFifteen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginTen"
+        android:text="Add An Event"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

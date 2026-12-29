@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginTen">
+        <RelativeLayout
+            android:padding="@dimen/marginTen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+                android:textSize="16sp"
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/marginFifteen"
+                android:text="Stores and offer near you"/>
+            <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                android:textColor="@color/hk_grey"
+                android:id="@+id/tv_title_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/marginFifteen"
+                android:text="Turn on your location. Just one tap and you can keep yourself updated about the best offers in town!"
+                android:layout_below="@+id/tv_title"/>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_title_1">
+                <ImageView
+                    android:id="@+id/iv_image"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/placeholder"/>
+                <com.jbs.hk.c.components.GradientButton
+                    android:textColor="@color/white"
+                    android:layout_gravity="center_vertical"
+                    android:padding="@dimen/marginTen"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="TURN ON LOCATION"
+                    android:layout_toRightOf="@+id/iv_image"
+                    android:layout_below="@+id/tv_title_1"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+        android:textSize="16sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginFifteen"
+        android:layout_marginTop="@dimen/marginFifteen"
+        android:text="Recommended offers"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_recommended_offers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+        android:textSize="16sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginFifteen"
+        android:layout_marginTop="@dimen/marginFifteen"
+        android:text="Discounts from your banks"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_bank_deal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

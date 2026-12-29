@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cv_budget"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/marginTen"
+    android:layout_marginTop="10dp"
+    android:layout_marginRight="@dimen/marginTen"
+    android:layout_marginBottom="@dimen/marginTen"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="8dp">
+    <RelativeLayout
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+            android:textSize="19sp"
+            android:ellipsize="end"
+            android:id="@+id/tv_category_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="230dp"
+            android:text="Total Budget Spent"
+            android:maxLines="1"
+            android:singleLine="true"/>
+        <ImageView
+            android:id="@+id/iv_more"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_more_vert_white_24dp"
+            android:tint="@color/hk_grey"
+            android:layout_alignParentEnd="true"/>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/marginFifteen">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@+id/rl_budget"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/marginTen"
+                android:layout_below="@+id/iv_more">
+                <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+                    android:textSize="20sp"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:id="@+id/tv_budget_spent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Rs 0"/>
+                <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                    android:id="@+id/tv_budget_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="/Rs 150000"
+                    android:layout_toRightOf="@+id/tv_budget_spent"/>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@+id/rl_budget2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_more">
+                <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                    android:textColor="@color/hk_grey"
+                    android:id="@+id/tv_left"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Remaining Amount: "
+                    android:layout_toLeftOf="@+id/tv_left_amount"
+                    android:layout_centerVertical="true"/>
+                <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                    android:id="@+id/tv_left_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rs 5000"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </LinearLayout>
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/marginTen"
+                android:progress="44"
+                android:progressDrawable="@drawable/progressbar"
+                android:layout_below="@+id/rl_budget"
+                style="@style/CustomProgressBarHorizontal"/>
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

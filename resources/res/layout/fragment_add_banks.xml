@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/gray"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="18sp"
+        android:gravity="center"
+        android:id="@+id/view3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"
+        android:text="Select Accounts"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"/>
+    <EditText
+        android:id="@+id/et_bank_name"
+        android:background="@drawable/round_corners"
+        android:padding="@dimen/marginFive"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginTop="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"
+        android:hint="Search by name.."
+        android:drawablePadding="@dimen/paddingTen"
+        android:layout_below="@+id/view3"
+        android:drawableEnd="@drawable/ic_search_black_24dp"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginTop="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"
+        android:layout_below="@+id/et_bank_name"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/tv_no_of_selected"
+        android:background="@color/hk_green"
+        android:padding="@dimen/paddingTen"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1 selected"
+        android:layout_above="@+id/recycler_view"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

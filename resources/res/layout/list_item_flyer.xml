@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/white"
+    android:padding="@dimen/marginTen"
+    android:layout_width="200dp"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/marginTen"
+    android:layout_marginTop="@dimen/marginTen">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.jbs.hk.c.components.CustomImageView
+            android:id="@+id/iv_flyer_image"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:src="@drawable/placeholder"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textSize="16sp"
+            android:id="@+id/tv_flyer_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFifteen"
+            android:layout_marginTop="@dimen/marginTen"
+            android:text="Carrefour"
+            android:layout_below="@+id/iv_flyer_image"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textSize="14sp"
+            android:textColor="@color/hk_grey"
+            android:id="@+id/tv_flyer_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFifteen"
+            android:layout_marginTop="@dimen/marginFive"
+            android:text="3 flyer"
+            android:layout_below="@+id/tv_flyer_name"/>
+        <ImageView
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_marginRight="@dimen/marginFive"
+            android:src="@drawable/ic_love_selected"
+            android:tint="@color/gray"
+            android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+</RelativeLayout>

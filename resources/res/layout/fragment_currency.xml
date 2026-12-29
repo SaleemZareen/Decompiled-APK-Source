@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="@dimen/marginTwenty"
+    android:layout_marginRight="@dimen/paddingTwenty">
+    <com.jbs.hk.c.components.custom_fonts.CustomEditText2
+        android:id="@+id/et_search"
+        android:background="@drawable/round_corners_events"
+        android:padding="@dimen/paddingTen"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"
+        android:hint="Search"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:drawableLeft="@drawable/ic_search_black_24dp"
+        android:drawablePadding="@dimen/marginFive"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_currency"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"
+        android:layout_above="@+id/btn_add_currency"
+        android:layout_below="@+id/et_search"/>
+    <com.jbs.hk.c.components.GradientButton
+        android:enabled="false"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/btn_add_currency"
+        android:paddingTop="@dimen/marginFifteen"
+        android:paddingBottom="@dimen/marginFifteen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/marginFifteen"
+        android:text="SET CURRRENCY"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

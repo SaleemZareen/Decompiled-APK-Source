@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/ll_no_budget"
+    android:background="@drawable/placeholder_image_nobudget"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_gravity="center_vertical"
+        android:orientation="vertical"
+        android:background="@color/hk_black"
+        android:paddingTop="@dimen/paddingTwenty"
+        android:paddingBottom="@dimen/paddingTwenty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:alpha="0.8">
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textSize="21sp"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:id="@+id/tv_no_budget"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seems like you don&apos;t"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textSize="21sp"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="have any budget set up"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:id="@+id/tv_set_budget"
+            android:background="@drawable/drawable_set_budget"
+            android:paddingLeft="@dimen/paddingThirty"
+            android:paddingTop="@dimen/paddingTen"
+            android:paddingRight="@dimen/paddingThirty"
+            android:paddingBottom="@dimen/paddingTen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/marginTen"
+            android:text="Tap to set a budget"
+            android:layout_below="@+id/tv_no_budget"
+            android:layout_centerHorizontal="true"
+            app:backgroundTint="@color/hk_green"/>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:id="@+id/tv_skip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/marginTen"
+                android:text="Skip for now"
+                android:layout_centerHorizontal="true"/>
+            <View
+                android:background="@color/white"
+                android:layout_width="wrap_content"
+                android:layout_height="1dp"
+                android:layout_below="@+id/tv_skip"
+                android:layout_alignStart="@+id/tv_skip"
+                android:layout_alignEnd="@+id/tv_skip"/>
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

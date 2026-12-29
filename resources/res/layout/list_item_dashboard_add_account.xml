@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="150dp">
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"
+        android:layout_marginBottom="@dimen/marginTen"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="5dp">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/paddingTen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add\10Account"
+                android:drawableTop="@drawable/add_account"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

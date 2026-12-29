@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/no_notif_layout"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/image_notif"
+            android:layout_width="wrap_content"
+            android:layout_height="200dp"
+            android:layout_marginBottom="15dp"
+            android:src="@drawable/no_active_notification"
+            android:scaleType="fitCenter"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+            android:textSize="@dimen/heading"
+            android:textColor="#000"
+            android:id="@+id/notif_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="No Active Notification"
+            android:layout_alignBottom="@+id/image_notif"
+            android:textAlignment="center"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:id="@+id/notif_desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="We will notify you on exciting \10 updates"
+            android:textAlignment="center"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_notification"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:textColor="#fff"
+        android:id="@+id/return_home_btn"
+        android:background="@drawable/toolbar_gradient"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="25dp"
+        android:text="Return To Home"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

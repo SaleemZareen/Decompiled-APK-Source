@@ -1,0 +1,16 @@
+package b.e.a.h;
+
+import android.animation.TimeInterpolator;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.PointF;
+
+/* JADX INFO: compiled from: Shape.kt */
+/* JADX INFO: loaded from: classes2.dex */
+public interface c {
+    TimeInterpolator a();
+
+    long b();
+
+    void c(Canvas canvas, PointF pointF, float f2, Paint paint);
+}

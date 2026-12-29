@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <View
+        android:id="@+id/view_type"
+        android:background="@color/red"
+        android:visibility="gone"
+        android:layout_width="3dp"
+        android:layout_height="match_parent"/>
+    <RelativeLayout
+        android:background="@color/white"
+        android:padding="@dimen/marginTen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/iv_image"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/travel_inactive"
+            android:layout_toRightOf="@+id/view"
+            android:layout_centerVertical="true"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:ellipsize="end"
+            android:id="@+id/tv_category_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFifteen"
+            android:maxWidth="200dp"
+            android:text="ATM Withdrawal"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:layout_toRightOf="@+id/iv_image"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textColor="@color/hk_grey"
+            android:id="@+id/tv_account_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFifteen"
+            android:text="Cash"
+            android:layout_toLeftOf="@+id/tv_date"
+            android:layout_toRightOf="@+id/iv_image"
+            android:layout_below="@+id/tv_category_name"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:id="@+id/tv_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFifteen"
+            android:layout_marginTop="@dimen/marginFive"
+            android:text="Transfer for account deletion"
+            android:maxLines="1"
+            android:layout_toRightOf="@+id/iv_image"
+            android:layout_below="@+id/tv_account_name"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+            android:textColor="@color/colorPrimaryDark"
+            android:id="@+id/tv_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rs 2500"
+            android:layout_alignParentEnd="true"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textSize="14sp"
+            android:textColor="@color/hk_grey"
+            android:id="@+id/tv_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6th Feb,Wednesday"
+            android:layout_below="@+id/tv_travel_amount"
+            android:layout_alignParentEnd="true"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textColor="@color/hk_grey"
+            android:id="@+id/tv_travel_amount"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="aed 45"
+            android:layout_below="@+id/tv_amount"
+            android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+    <View
+        android:background="@color/gray"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"/>
+</LinearLayout>

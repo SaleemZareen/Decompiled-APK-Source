@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+        android:textSize="20sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"
+        android:text="WHATS NEW"/>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginTop="@dimen/marginFifteen"
+        android:src="@drawable/walkthrough_1"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textColor="@color/hk_grey"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginTen"
+        android:layout_marginTop="@dimen/marginFifteen"
+        android:text="Tags work just like a sub-category in Hysab kytab. So, if you want segmentation, you can use tags!"/>
+</LinearLayout>

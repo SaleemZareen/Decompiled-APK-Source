@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="13sp"
+        android:id="@+id/tv_location_name"
+        android:background="@drawable/round_shape_edittext"
+        android:paddingLeft="@dimen/paddingTen"
+        android:paddingTop="@dimen/marginFive"
+        android:paddingRight="@dimen/paddingTen"
+        android:paddingBottom="@dimen/marginFive"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginFive"
+        android:text="City Tower"
+        android:backgroundTint="@color/gray"/>
+</RelativeLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="@dimen/marginTwenty"
+    android:layout_marginTop="@dimen/marginTwenty"
+    android:layout_marginRight="@dimen/paddingTwenty">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+        android:textSize="19sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose Brand"/>
+    <EditText
+        android:id="@+id/et_search"
+        android:background="@drawable/round_corners_events"
+        android:padding="@dimen/paddingTen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"
+        android:hint="Search"
+        android:drawableLeft="@drawable/ic_search_black_24dp"
+        android:drawablePadding="@dimen/marginFive"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_bank"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"/>
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

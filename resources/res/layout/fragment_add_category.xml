@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <View
+        android:background="@drawable/toolbar_gradient"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTwenty"
+        android:layout_marginTop="@dimen/marginTwenty"
+        android:layout_marginRight="@dimen/marginTwenty"
+        android:layout_marginBottom="@dimen/marginFive"
+        app:cardCornerRadius="2dp"
+        app:cardElevation="10dp">
+        <RelativeLayout
+            android:padding="@dimen/marginTen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:gravity="center"
+                android:id="@+id/ll_top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toLeftOf="@+id/iv_calculator">
+                <com.jbs.hk.c.components.custom_fonts.AccountTitleEditText
+                    android:textSize="20sp"
+                    android:textColor="@color/hk_black"
+                    android:textColorHint="@color/hk_grey"
+                    android:gravity="center"
+                    android:id="@+id/et_category_name"
+                    android:background="@null"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:hint="Category Name"
+                    android:maxLines="1"
+                    android:layout_centerHorizontal="true"
+                    android:inputType="textCapSentences"
+                    android:imeOptions="actionDone"
+                    android:textDirection="inherit"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginTen"
+        android:text="Linked to:"
+        android:layout_below="@+id/cv_amount"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_category"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/marginFive"
+        android:layout_marginRight="@dimen/marginFive"
+        android:layout_above="@+id/btn_add_category"
+        android:layout_below="@+id/title"/>
+    <com.jbs.hk.c.components.GradientButton
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/btn_add_category"
+        android:paddingTop="@dimen/marginTen"
+        android:paddingBottom="@dimen/marginTen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginTen"
+        android:text="Create Category"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

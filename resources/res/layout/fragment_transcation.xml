@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <EditText
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/inputAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Amount"
+            android:ems="10"
+            android:inputType="number"/>
+        <EditText
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/inputDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Date"
+            android:ems="10"
+            android:drawableRight="@drawable/ic_today_black_24dp"
+            android:inputType="date"/>
+        <EditText
+            android:layout_gravity="right"
+            android:id="@+id/inputDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Description"/>
+        <Spinner
+            android:textColorHint="#05ab9a"
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Choose Category"/>
+        <Spinner
+            android:textColorHint="#05ab9a"
+            android:id="@+id/spinnerAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Choose Account"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+[
+  {
+    "account_id": 1,
+    "title": "Cash",
+    "box_icon": "@drawable/bt_88",
+    "box_color": "#5e35b1",
+    "balance_amount": "0.00",
+    "acc_type": "Cash",
+    "user_id": 0
+  },
+  {
+    "account_id": 2,
+    "title": "Savings",
+    "box_icon": "@drawable/saving_plan",
+    "box_color": "#5e35b1",
+    "balance_amount": "0.00",
+    "acc_type": "Savings",
+    "user_id": 0
+  }
+]

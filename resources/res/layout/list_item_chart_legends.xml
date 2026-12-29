@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/marginFive">
+    <ImageView
+        android:id="@+id/iv_color"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_marginRight="@dimen/marginFive"
+        android:src="@drawable/status_button_offline"
+        android:tint="@color/hk_green"
+        android:layout_centerVertical="true"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="12sp"
+        android:id="@+id/tv_legend_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/marginFive"
+        android:text="EATING OUT"
+        android:layout_toRightOf="@+id/iv_color"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="12sp"
+        android:textColor="@color/hk_grey"
+        android:id="@+id/tv_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rs 15"
+        android:layout_toRightOf="@+id/iv_color"
+        android:layout_below="@+id/tv_legend_name"/>
+</RelativeLayout>

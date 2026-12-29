@@ -1,0 +1,1752 @@
+[
+  {
+    "country_name": "Afghanistan",
+    "country_iso_code_2dg": "AF",
+    "country_iso_code_3dg": "AFG",
+    "dial_code": 93,
+    "country_currency_3dg": "AFN"
+  },
+  {
+    "country_name": "Aland Islands",
+    "country_iso_code_2dg": "AX",
+    "country_iso_code_3dg": "ALA",
+    "dial_code": 35818,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Albania",
+    "country_iso_code_2dg": "AL",
+    "country_iso_code_3dg": "ALB",
+    "dial_code": 355,
+    "country_currency_3dg": "ALL"
+  },
+  {
+    "country_name": "Algeria",
+    "country_iso_code_2dg": "DZ",
+    "country_iso_code_3dg": "DZA",
+    "dial_code": 213,
+    "country_currency_3dg": "DZD"
+  },
+  {
+    "country_name": "American Samoa",
+    "country_iso_code_2dg": "AS",
+    "country_iso_code_3dg": "ASM",
+    "dial_code": 1684,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Andorra",
+    "country_iso_code_2dg": "AD",
+    "country_iso_code_3dg": "AND",
+    "dial_code": 376,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Angola",
+    "country_iso_code_2dg": "AO",
+    "country_iso_code_3dg": "AGO",
+    "dial_code": 244,
+    "country_currency_3dg": "AOA"
+  },
+  {
+    "country_name": "Anguilla",
+    "country_iso_code_2dg": "AI",
+    "country_iso_code_3dg": "AIA",
+    "dial_code": 1264,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Antarctica",
+    "country_iso_code_2dg": "AQ",
+    "country_iso_code_3dg": "ATA",
+    "dial_code": 1,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Antigua and Barbuda",
+    "country_iso_code_2dg": "AG",
+    "country_iso_code_3dg": "ATG",
+    "dial_code": 1268,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Argentina",
+    "country_iso_code_2dg": "AR",
+    "country_iso_code_3dg": "ARG",
+    "dial_code": 54,
+    "country_currency_3dg": "ARS"
+  },
+  {
+    "country_name": "Armenia",
+    "country_iso_code_2dg": "AM",
+    "country_iso_code_3dg": "ARM",
+    "dial_code": 374,
+    "country_currency_3dg": "AMD"
+  },
+  {
+    "country_name": "Aruba",
+    "country_iso_code_2dg": "AW",
+    "country_iso_code_3dg": "ABW",
+    "dial_code": 297,
+    "country_currency_3dg": "AWG"
+  },
+  {
+    "country_name": "Australia",
+    "country_iso_code_2dg": "AU",
+    "country_iso_code_3dg": "AUS",
+    "dial_code": 61,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "Austria",
+    "country_iso_code_2dg": "AT",
+    "country_iso_code_3dg": "AUT",
+    "dial_code": 43,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Azerbaijan",
+    "country_iso_code_2dg": "AZ",
+    "country_iso_code_3dg": "AZE",
+    "dial_code": 994,
+    "country_currency_3dg": "AZN"
+  },
+  {
+    "country_name": "Bahamas",
+    "country_iso_code_2dg": "BS",
+    "country_iso_code_3dg": "BHS",
+    "dial_code": 1242,
+    "country_currency_3dg": "BSD"
+  },
+  {
+    "country_name": "Bahrain",
+    "country_iso_code_2dg": "BH",
+    "country_iso_code_3dg": "BHR",
+    "dial_code": 973,
+    "country_currency_3dg": "BHD"
+  },
+  {
+    "country_name": "Bangladesh",
+    "country_iso_code_2dg": "BD",
+    "country_iso_code_3dg": "BGD",
+    "dial_code": 880,
+    "country_currency_3dg": "BDT"
+  },
+  {
+    "country_name": "Barbados",
+    "country_iso_code_2dg": "BB",
+    "country_iso_code_3dg": "BRB",
+    "dial_code": 1246,
+    "country_currency_3dg": "BBD"
+  },
+  {
+    "country_name": "Belarus",
+    "country_iso_code_2dg": "BY",
+    "country_iso_code_3dg": "BLR",
+    "dial_code": 375,
+    "country_currency_3dg": "BYR"
+  },
+  {
+    "country_name": "Belgium",
+    "country_iso_code_2dg": "BE",
+    "country_iso_code_3dg": "BEL",
+    "dial_code": 32,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Belize",
+    "country_iso_code_2dg": "BZ",
+    "country_iso_code_3dg": "BLZ",
+    "dial_code": 501,
+    "country_currency_3dg": "BZD"
+  },
+  {
+    "country_name": "Benin",
+    "country_iso_code_2dg": "BJ",
+    "country_iso_code_3dg": "BEN",
+    "dial_code": 229,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Bermuda",
+    "country_iso_code_2dg": "BM",
+    "country_iso_code_3dg": "BMU",
+    "dial_code": 1441,
+    "country_currency_3dg": "BMD"
+  },
+  {
+    "country_name": "Bhutan",
+    "country_iso_code_2dg": "BT",
+    "country_iso_code_3dg": "BTN",
+    "dial_code": 975,
+    "country_currency_3dg": "BTN"
+  },
+  {
+    "country_name": "Bolivia",
+    "country_iso_code_2dg": "BO",
+    "country_iso_code_3dg": "BOL",
+    "dial_code": 591,
+    "country_currency_3dg": "BOB"
+  },
+  {
+    "country_name": "Bonaire, Saint Eustatius and Saba",
+    "country_iso_code_2dg": "BQ",
+    "country_iso_code_3dg": "BES",
+    "dial_code": 599,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Bosnia and Herzegovina",
+    "country_iso_code_2dg": "BA",
+    "country_iso_code_3dg": "BIH",
+    "dial_code": 387,
+    "country_currency_3dg": "BAM"
+  },
+  {
+    "country_name": "Botswana",
+    "country_iso_code_2dg": "BW",
+    "country_iso_code_3dg": "BWA",
+    "dial_code": 267,
+    "country_currency_3dg": "BWP"
+  },
+  {
+    "country_name": "Bouvet Island",
+    "country_iso_code_2dg": "BV",
+    "country_iso_code_3dg": "BVT",
+    "dial_code": 1,
+    "country_currency_3dg": "NOK"
+  },
+  {
+    "country_name": "Brazil",
+    "country_iso_code_2dg": "BR",
+    "country_iso_code_3dg": "BRA",
+    "dial_code": 55,
+    "country_currency_3dg": "BRL"
+  },
+  {
+    "country_name": "British Indian Ocean Territory",
+    "country_iso_code_2dg": "IO",
+    "country_iso_code_3dg": "IOT",
+    "dial_code": 246,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "British Virgin Islands",
+    "country_iso_code_2dg": "VG",
+    "country_iso_code_3dg": "VGB",
+    "dial_code": 1284,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Brunei",
+    "country_iso_code_2dg": "BN",
+    "country_iso_code_3dg": "BRN",
+    "dial_code": 673,
+    "country_currency_3dg": "BND"
+  },
+  {
+    "country_name": "Bulgaria",
+    "country_iso_code_2dg": "BG",
+    "country_iso_code_3dg": "BGR",
+    "dial_code": 359,
+    "country_currency_3dg": "BGN"
+  },
+  {
+    "country_name": "Burkina Faso",
+    "country_iso_code_2dg": "BF",
+    "country_iso_code_3dg": "BFA",
+    "dial_code": 226,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Burundi",
+    "country_iso_code_2dg": "BI",
+    "country_iso_code_3dg": "BDI",
+    "dial_code": 257,
+    "country_currency_3dg": "BIF"
+  },
+  {
+    "country_name": "Cambodia",
+    "country_iso_code_2dg": "KH",
+    "country_iso_code_3dg": "KHM",
+    "dial_code": 855,
+    "country_currency_3dg": "KHR"
+  },
+  {
+    "country_name": "Cameroon",
+    "country_iso_code_2dg": "CM",
+    "country_iso_code_3dg": "CMR",
+    "dial_code": 237,
+    "country_currency_3dg": "XAF"
+  },
+  {
+    "country_name": "Canada",
+    "country_iso_code_2dg": "CA",
+    "country_iso_code_3dg": "CAN",
+    "dial_code": 1,
+    "country_currency_3dg": "CAD"
+  },
+  {
+    "country_name": "Cape Verde",
+    "country_iso_code_2dg": "CV",
+    "country_iso_code_3dg": "CPV",
+    "dial_code": 238,
+    "country_currency_3dg": "CVE"
+  },
+  {
+    "country_name": "Cayman Islands",
+    "country_iso_code_2dg": "KY",
+    "country_iso_code_3dg": "CYM",
+    "dial_code": 1345,
+    "country_currency_3dg": "KYD"
+  },
+  {
+    "country_name": "Central African Republic",
+    "country_iso_code_2dg": "CF",
+    "country_iso_code_3dg": "CAF",
+    "dial_code": 236,
+    "country_currency_3dg": "XAF"
+  },
+  {
+    "country_name": "Chad",
+    "country_iso_code_2dg": "TD",
+    "country_iso_code_3dg": "TCD",
+    "dial_code": 235,
+    "country_currency_3dg": "XAF"
+  },
+  {
+    "country_name": "Chile",
+    "country_iso_code_2dg": "CL",
+    "country_iso_code_3dg": "CHL",
+    "dial_code": 56,
+    "country_currency_3dg": "CLP"
+  },
+  {
+    "country_name": "China",
+    "country_iso_code_2dg": "CN",
+    "country_iso_code_3dg": "CHN",
+    "dial_code": 86,
+    "country_currency_3dg": "CNY"
+  },
+  {
+    "country_name": "Christmas Island",
+    "country_iso_code_2dg": "CX",
+    "country_iso_code_3dg": "CXR",
+    "dial_code": 61,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "Cocos Islands",
+    "country_iso_code_2dg": "CC",
+    "country_iso_code_3dg": "CCK",
+    "dial_code": 61,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "Colombia",
+    "country_iso_code_2dg": "CO",
+    "country_iso_code_3dg": "COL",
+    "dial_code": 57,
+    "country_currency_3dg": "COP"
+  },
+  {
+    "country_name": "Comoros",
+    "country_iso_code_2dg": "KM",
+    "country_iso_code_3dg": "COM",
+    "dial_code": 269,
+    "country_currency_3dg": "KMF"
+  },
+  {
+    "country_name": "Cook Islands",
+    "country_iso_code_2dg": "CK",
+    "country_iso_code_3dg": "COK",
+    "dial_code": 682,
+    "country_currency_3dg": "NZD"
+  },
+  {
+    "country_name": "Costa Rica",
+    "country_iso_code_2dg": "CR",
+    "country_iso_code_3dg": "CRI",
+    "dial_code": 506,
+    "country_currency_3dg": "CRC"
+  },
+  {
+    "country_name": "Croatia",
+    "country_iso_code_2dg": "HR",
+    "country_iso_code_3dg": "HRV",
+    "dial_code": 385,
+    "country_currency_3dg": "HRK"
+  },
+  {
+    "country_name": "Cuba",
+    "country_iso_code_2dg": "CU",
+    "country_iso_code_3dg": "CUB",
+    "dial_code": 53,
+    "country_currency_3dg": "CUP"
+  },
+  {
+    "country_name": "Curacao",
+    "country_iso_code_2dg": "CW",
+    "country_iso_code_3dg": "CUW",
+    "dial_code": 599,
+    "country_currency_3dg": "ANG"
+  },
+  {
+    "country_name": "Cyprus",
+    "country_iso_code_2dg": "CY",
+    "country_iso_code_3dg": "CYP",
+    "dial_code": 357,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Czech Republic",
+    "country_iso_code_2dg": "CZ",
+    "country_iso_code_3dg": "CZE",
+    "dial_code": 420,
+    "country_currency_3dg": "CZK"
+  },
+  {
+    "country_name": "Democratic Republic of the Congo",
+    "country_iso_code_2dg": "CD",
+    "country_iso_code_3dg": "COD",
+    "dial_code": 243,
+    "country_currency_3dg": "CDF"
+  },
+  {
+    "country_name": "Denmark",
+    "country_iso_code_2dg": "DK",
+    "country_iso_code_3dg": "DNK",
+    "dial_code": 45,
+    "country_currency_3dg": "DKK"
+  },
+  {
+    "country_name": "Djibouti",
+    "country_iso_code_2dg": "DJ",
+    "country_iso_code_3dg": "DJI",
+    "dial_code": 253,
+    "country_currency_3dg": "DJF"
+  },
+  {
+    "country_name": "Dominica",
+    "country_iso_code_2dg": "DM",
+    "country_iso_code_3dg": "DMA",
+    "dial_code": 1767,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Dominican Republic",
+    "country_iso_code_2dg": "DO",
+    "country_iso_code_3dg": "DOM",
+    "dial_code": 1809,
+    "country_currency_3dg": "DOP"
+  },
+  {
+    "country_name": "East Timor",
+    "country_iso_code_2dg": "TL",
+    "country_iso_code_3dg": "TLS",
+    "dial_code": 670,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Ecuador",
+    "country_iso_code_2dg": "EC",
+    "country_iso_code_3dg": "ECU",
+    "dial_code": 593,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Egypt",
+    "country_iso_code_2dg": "EG",
+    "country_iso_code_3dg": "EGY",
+    "dial_code": 20,
+    "country_currency_3dg": "EGP"
+  },
+  {
+    "country_name": "El Salvador",
+    "country_iso_code_2dg": "SV",
+    "country_iso_code_3dg": "SLV",
+    "dial_code": 503,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "country_iso_code_2dg": "GQ",
+    "country_iso_code_3dg": "GNQ",
+    "dial_code": 240,
+    "country_currency_3dg": "XAF"
+  },
+  {
+    "country_name": "Eritrea",
+    "country_iso_code_2dg": "ER",
+    "country_iso_code_3dg": "ERI",
+    "dial_code": 291,
+    "country_currency_3dg": "ERN"
+  },
+  {
+    "country_name": "Estonia",
+    "country_iso_code_2dg": "EE",
+    "country_iso_code_3dg": "EST",
+    "dial_code": 372,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Ethiopia",
+    "country_iso_code_2dg": "ET",
+    "country_iso_code_3dg": "ETH",
+    "dial_code": 251,
+    "country_currency_3dg": "ETB"
+  },
+  {
+    "country_name": "Falkland Islands",
+    "country_iso_code_2dg": "FK",
+    "country_iso_code_3dg": "FLK",
+    "dial_code": 500,
+    "country_currency_3dg": "FKP"
+  },
+  {
+    "country_name": "Faroe Islands",
+    "country_iso_code_2dg": "FO",
+    "country_iso_code_3dg": "FRO",
+    "dial_code": 298,
+    "country_currency_3dg": "DKK"
+  },
+  {
+    "country_name": "Fiji",
+    "country_iso_code_2dg": "FJ",
+    "country_iso_code_3dg": "FJI",
+    "dial_code": 679,
+    "country_currency_3dg": "FJD"
+  },
+  {
+    "country_name": "Finland",
+    "country_iso_code_2dg": "FI",
+    "country_iso_code_3dg": "FIN",
+    "dial_code": 358,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "France",
+    "country_iso_code_2dg": "FR",
+    "country_iso_code_3dg": "FRA",
+    "dial_code": 33,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "French Guiana",
+    "country_iso_code_2dg": "GF",
+    "country_iso_code_3dg": "GUF",
+    "dial_code": 594,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "French Polynesia",
+    "country_iso_code_2dg": "PF",
+    "country_iso_code_3dg": "PYF",
+    "dial_code": 689,
+    "country_currency_3dg": "XPF"
+  },
+  {
+    "country_name": "French Southern Territories",
+    "country_iso_code_2dg": "TF",
+    "country_iso_code_3dg": "ATF",
+    "dial_code": 1,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Gabon",
+    "country_iso_code_2dg": "GA",
+    "country_iso_code_3dg": "GAB",
+    "dial_code": 241,
+    "country_currency_3dg": "XAF"
+  },
+  {
+    "country_name": "Gambia",
+    "country_iso_code_2dg": "GM",
+    "country_iso_code_3dg": "GMB",
+    "dial_code": 220,
+    "country_currency_3dg": "GMD"
+  },
+  {
+    "country_name": "Georgia",
+    "country_iso_code_2dg": "GE",
+    "country_iso_code_3dg": "GEO",
+    "dial_code": 995,
+    "country_currency_3dg": "GEL"
+  },
+  {
+    "country_name": "Germany",
+    "country_iso_code_2dg": "DE",
+    "country_iso_code_3dg": "DEU",
+    "dial_code": 49,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Ghana",
+    "country_iso_code_2dg": "GH",
+    "country_iso_code_3dg": "GHA",
+    "dial_code": 233,
+    "country_currency_3dg": "GHS"
+  },
+  {
+    "country_name": "Gibraltar",
+    "country_iso_code_2dg": "GI",
+    "country_iso_code_3dg": "GIB",
+    "dial_code": 350,
+    "country_currency_3dg": "GIP"
+  },
+  {
+    "country_name": "Greece",
+    "country_iso_code_2dg": "GR",
+    "country_iso_code_3dg": "GRC",
+    "dial_code": 30,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Greenland",
+    "country_iso_code_2dg": "GL",
+    "country_iso_code_3dg": "GRL",
+    "dial_code": 299,
+    "country_currency_3dg": "DKK"
+  },
+  {
+    "country_name": "Grenada",
+    "country_iso_code_2dg": "GD",
+    "country_iso_code_3dg": "GRD",
+    "dial_code": 1473,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Guadeloupe",
+    "country_iso_code_2dg": "GP",
+    "country_iso_code_3dg": "GLP",
+    "dial_code": 590,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Guam",
+    "country_iso_code_2dg": "GU",
+    "country_iso_code_3dg": "GUM",
+    "dial_code": 1671,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Guatemala",
+    "country_iso_code_2dg": "GT",
+    "country_iso_code_3dg": "GTM",
+    "dial_code": 502,
+    "country_currency_3dg": "GTQ"
+  },
+  {
+    "country_name": "Guernsey",
+    "country_iso_code_2dg": "GG",
+    "country_iso_code_3dg": "GGY",
+    "dial_code": 441481,
+    "country_currency_3dg": "GBP"
+  },
+  {
+    "country_name": "Guinea",
+    "country_iso_code_2dg": "GN",
+    "country_iso_code_3dg": "GIN",
+    "dial_code": 224,
+    "country_currency_3dg": "GNF"
+  },
+  {
+    "country_name": "Guinea-Bissau",
+    "country_iso_code_2dg": "GW",
+    "country_iso_code_3dg": "GNB",
+    "dial_code": 245,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Guyana",
+    "country_iso_code_2dg": "GY",
+    "country_iso_code_3dg": "GUY",
+    "dial_code": 592,
+    "country_currency_3dg": "GYD"
+  },
+  {
+    "country_name": "Haiti",
+    "country_iso_code_2dg": "HT",
+    "country_iso_code_3dg": "HTI",
+    "dial_code": 509,
+    "country_currency_3dg": "HTG"
+  },
+  {
+    "country_name": "Heard Island and McDonald Islands",
+    "country_iso_code_2dg": "HM",
+    "country_iso_code_3dg": "HMD",
+    "dial_code": 1,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "Honduras",
+    "country_iso_code_2dg": "HN",
+    "country_iso_code_3dg": "HND",
+    "dial_code": 504,
+    "country_currency_3dg": "HNL"
+  },
+  {
+    "country_name": "Hong Kong",
+    "country_iso_code_2dg": "HK",
+    "country_iso_code_3dg": "HKG",
+    "dial_code": 852,
+    "country_currency_3dg": "HKD"
+  },
+  {
+    "country_name": "Hungary",
+    "country_iso_code_2dg": "HU",
+    "country_iso_code_3dg": "HUN",
+    "dial_code": 36,
+    "country_currency_3dg": "HUF"
+  },
+  {
+    "country_name": "Iceland",
+    "country_iso_code_2dg": "IS",
+    "country_iso_code_3dg": "ISL",
+    "dial_code": 354,
+    "country_currency_3dg": "ISK"
+  },
+  {
+    "country_name": "India",
+    "country_iso_code_2dg": "IN",
+    "country_iso_code_3dg": "IND",
+    "dial_code": 91,
+    "country_currency_3dg": "INR"
+  },
+  {
+    "country_name": "Indonesia",
+    "country_iso_code_2dg": "ID",
+    "country_iso_code_3dg": "IDN",
+    "dial_code": 62,
+    "country_currency_3dg": "IDR"
+  },
+  {
+    "country_name": "Iran",
+    "country_iso_code_2dg": "IR",
+    "country_iso_code_3dg": "IRN",
+    "dial_code": 98,
+    "country_currency_3dg": "IRR"
+  },
+  {
+    "country_name": "Iraq",
+    "country_iso_code_2dg": "IQ",
+    "country_iso_code_3dg": "IRQ",
+    "dial_code": 964,
+    "country_currency_3dg": "IQD"
+  },
+  {
+    "country_name": "Ireland",
+    "country_iso_code_2dg": "IE",
+    "country_iso_code_3dg": "IRL",
+    "dial_code": 353,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Isle of Man",
+    "country_iso_code_2dg": "IM",
+    "country_iso_code_3dg": "IMN",
+    "dial_code": 441624,
+    "country_currency_3dg": "GBP"
+  },
+  {
+    "country_name": "Israel",
+    "country_iso_code_2dg": "IL",
+    "country_iso_code_3dg": "ISR",
+    "dial_code": 972,
+    "country_currency_3dg": "ILS"
+  },
+  {
+    "country_name": "Italy",
+    "country_iso_code_2dg": "IT",
+    "country_iso_code_3dg": "ITA",
+    "dial_code": 39,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Ivory Coast",
+    "country_iso_code_2dg": "CI",
+    "country_iso_code_3dg": "CIV",
+    "dial_code": 225,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Jamaica",
+    "country_iso_code_2dg": "JM",
+    "country_iso_code_3dg": "JAM",
+    "dial_code": 1876,
+    "country_currency_3dg": "JMD"
+  },
+  {
+    "country_name": "Japan",
+    "country_iso_code_2dg": "JP",
+    "country_iso_code_3dg": "JPN",
+    "dial_code": 81,
+    "country_currency_3dg": "JPY"
+  },
+  {
+    "country_name": "Jersey",
+    "country_iso_code_2dg": "JE",
+    "country_iso_code_3dg": "JEY",
+    "dial_code": 441534,
+    "country_currency_3dg": "GBP"
+  },
+  {
+    "country_name": "Jordan",
+    "country_iso_code_2dg": "JO",
+    "country_iso_code_3dg": "JOR",
+    "dial_code": 962,
+    "country_currency_3dg": "JOD"
+  },
+  {
+    "country_name": "Kazakhstan",
+    "country_iso_code_2dg": "KZ",
+    "country_iso_code_3dg": "KAZ",
+    "dial_code": 7,
+    "country_currency_3dg": "KZT"
+  },
+  {
+    "country_name": "Kenya",
+    "country_iso_code_2dg": "KE",
+    "country_iso_code_3dg": "KEN",
+    "dial_code": 254,
+    "country_currency_3dg": "KES"
+  },
+  {
+    "country_name": "Kiribati",
+    "country_iso_code_2dg": "KI",
+    "country_iso_code_3dg": "KIR",
+    "dial_code": 686,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "Kosovo",
+    "country_iso_code_2dg": "XK",
+    "country_iso_code_3dg": "XKX",
+    "dial_code": 1,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Kuwait",
+    "country_iso_code_2dg": "KW",
+    "country_iso_code_3dg": "KWT",
+    "dial_code": 965,
+    "country_currency_3dg": "KWD"
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "country_iso_code_2dg": "KG",
+    "country_iso_code_3dg": "KGZ",
+    "dial_code": 996,
+    "country_currency_3dg": "KGS"
+  },
+  {
+    "country_name": "Laos",
+    "country_iso_code_2dg": "LA",
+    "country_iso_code_3dg": "LAO",
+    "dial_code": 856,
+    "country_currency_3dg": "LAK"
+  },
+  {
+    "country_name": "Latvia",
+    "country_iso_code_2dg": "LV",
+    "country_iso_code_3dg": "LVA",
+    "dial_code": 371,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Lebanon",
+    "country_iso_code_2dg": "LB",
+    "country_iso_code_3dg": "LBN",
+    "dial_code": 961,
+    "country_currency_3dg": "LBP"
+  },
+  {
+    "country_name": "Lesotho",
+    "country_iso_code_2dg": "LS",
+    "country_iso_code_3dg": "LSO",
+    "dial_code": 266,
+    "country_currency_3dg": "LSL"
+  },
+  {
+    "country_name": "Liberia",
+    "country_iso_code_2dg": "LR",
+    "country_iso_code_3dg": "LBR",
+    "dial_code": 231,
+    "country_currency_3dg": "LRD"
+  },
+  {
+    "country_name": "Libya",
+    "country_iso_code_2dg": "LY",
+    "country_iso_code_3dg": "LBY",
+    "dial_code": 218,
+    "country_currency_3dg": "LYD"
+  },
+  {
+    "country_name": "Liechtenstein",
+    "country_iso_code_2dg": "LI",
+    "country_iso_code_3dg": "LIE",
+    "dial_code": 423,
+    "country_currency_3dg": "CHF"
+  },
+  {
+    "country_name": "Lithuania",
+    "country_iso_code_2dg": "LT",
+    "country_iso_code_3dg": "LTU",
+    "dial_code": 370,
+    "country_currency_3dg": "LTL"
+  },
+  {
+    "country_name": "Luxembourg",
+    "country_iso_code_2dg": "LU",
+    "country_iso_code_3dg": "LUX",
+    "dial_code": 352,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Macao",
+    "country_iso_code_2dg": "MO",
+    "country_iso_code_3dg": "MAC",
+    "dial_code": 853,
+    "country_currency_3dg": "MOP"
+  },
+  {
+    "country_name": "Macedonia",
+    "country_iso_code_2dg": "MK",
+    "country_iso_code_3dg": "MKD",
+    "dial_code": 389,
+    "country_currency_3dg": "MKD"
+  },
+  {
+    "country_name": "Madagascar",
+    "country_iso_code_2dg": "MG",
+    "country_iso_code_3dg": "MDG",
+    "dial_code": 261,
+    "country_currency_3dg": "MGA"
+  },
+  {
+    "country_name": "Malawi",
+    "country_iso_code_2dg": "MW",
+    "country_iso_code_3dg": "MWI",
+    "dial_code": 265,
+    "country_currency_3dg": "MWK"
+  },
+  {
+    "country_name": "Malaysia",
+    "country_iso_code_2dg": "MY",
+    "country_iso_code_3dg": "MYS",
+    "dial_code": 60,
+    "country_currency_3dg": "MYR"
+  },
+  {
+    "country_name": "Maldives",
+    "country_iso_code_2dg": "MV",
+    "country_iso_code_3dg": "MDV",
+    "dial_code": 960,
+    "country_currency_3dg": "MVR"
+  },
+  {
+    "country_name": "Mali",
+    "country_iso_code_2dg": "ML",
+    "country_iso_code_3dg": "MLI",
+    "dial_code": 223,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Malta",
+    "country_iso_code_2dg": "MT",
+    "country_iso_code_3dg": "MLT",
+    "dial_code": 356,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Marshall Islands",
+    "country_iso_code_2dg": "MH",
+    "country_iso_code_3dg": "MHL",
+    "dial_code": 692,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Martinique",
+    "country_iso_code_2dg": "MQ",
+    "country_iso_code_3dg": "MTQ",
+    "dial_code": 596,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Mauritania",
+    "country_iso_code_2dg": "MR",
+    "country_iso_code_3dg": "MRT",
+    "dial_code": 222,
+    "country_currency_3dg": "MRO"
+  },
+  {
+    "country_name": "Mauritius",
+    "country_iso_code_2dg": "MU",
+    "country_iso_code_3dg": "MUS",
+    "dial_code": 230,
+    "country_currency_3dg": "MUR"
+  },
+  {
+    "country_name": "Mayotte",
+    "country_iso_code_2dg": "YT",
+    "country_iso_code_3dg": "MYT",
+    "dial_code": 262,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Mexico",
+    "country_iso_code_2dg": "MX",
+    "country_iso_code_3dg": "MEX",
+    "dial_code": 52,
+    "country_currency_3dg": "MXN"
+  },
+  {
+    "country_name": "Micronesia",
+    "country_iso_code_2dg": "FM",
+    "country_iso_code_3dg": "FSM",
+    "dial_code": 691,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Moldova",
+    "country_iso_code_2dg": "MD",
+    "country_iso_code_3dg": "MDA",
+    "dial_code": 373,
+    "country_currency_3dg": "MDL"
+  },
+  {
+    "country_name": "Monaco",
+    "country_iso_code_2dg": "MC",
+    "country_iso_code_3dg": "MCO",
+    "dial_code": 377,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Mongolia",
+    "country_iso_code_2dg": "MN",
+    "country_iso_code_3dg": "MNG",
+    "dial_code": 976,
+    "country_currency_3dg": "MNT"
+  },
+  {
+    "country_name": "Montenegro",
+    "country_iso_code_2dg": "ME",
+    "country_iso_code_3dg": "MNE",
+    "dial_code": 382,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Montserrat",
+    "country_iso_code_2dg": "MS",
+    "country_iso_code_3dg": "MSR",
+    "dial_code": 1664,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Morocco",
+    "country_iso_code_2dg": "MA",
+    "country_iso_code_3dg": "MAR",
+    "dial_code": 212,
+    "country_currency_3dg": "MAD"
+  },
+  {
+    "country_name": "Mozambique",
+    "country_iso_code_2dg": "MZ",
+    "country_iso_code_3dg": "MOZ",
+    "dial_code": 258,
+    "country_currency_3dg": "MZN"
+  },
+  {
+    "country_name": "Myanmar",
+    "country_iso_code_2dg": "MM",
+    "country_iso_code_3dg": "MMR",
+    "dial_code": 95,
+    "country_currency_3dg": "MMK"
+  },
+  {
+    "country_name": "Namibia",
+    "country_iso_code_2dg": "NA",
+    "country_iso_code_3dg": "NAM",
+    "dial_code": 264,
+    "country_currency_3dg": "NAD"
+  },
+  {
+    "country_name": "Nauru",
+    "country_iso_code_2dg": "NR",
+    "country_iso_code_3dg": "NRU",
+    "dial_code": 674,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "Nepal",
+    "country_iso_code_2dg": "NP",
+    "country_iso_code_3dg": "NPL",
+    "dial_code": 977,
+    "country_currency_3dg": "NPR"
+  },
+  {
+    "country_name": "Netherlands",
+    "country_iso_code_2dg": "NL",
+    "country_iso_code_3dg": "NLD",
+    "dial_code": 31,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "New Caledonia",
+    "country_iso_code_2dg": "NC",
+    "country_iso_code_3dg": "NCL",
+    "dial_code": 687,
+    "country_currency_3dg": "XPF"
+  },
+  {
+    "country_name": "New Zealand",
+    "country_iso_code_2dg": "NZ",
+    "country_iso_code_3dg": "NZL",
+    "dial_code": 64,
+    "country_currency_3dg": "NZD"
+  },
+  {
+    "country_name": "Nicaragua",
+    "country_iso_code_2dg": "NI",
+    "country_iso_code_3dg": "NIC",
+    "dial_code": 505,
+    "country_currency_3dg": "NIO"
+  },
+  {
+    "country_name": "Niger",
+    "country_iso_code_2dg": "NE",
+    "country_iso_code_3dg": "NER",
+    "dial_code": 227,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Nigeria",
+    "country_iso_code_2dg": "NG",
+    "country_iso_code_3dg": "NGA",
+    "dial_code": 234,
+    "country_currency_3dg": "NGN"
+  },
+  {
+    "country_name": "Niue",
+    "country_iso_code_2dg": "NU",
+    "country_iso_code_3dg": "NIU",
+    "dial_code": 683,
+    "country_currency_3dg": "NZD"
+  },
+  {
+    "country_name": "Norfolk Island",
+    "country_iso_code_2dg": "NF",
+    "country_iso_code_3dg": "NFK",
+    "dial_code": 672,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "North Korea",
+    "country_iso_code_2dg": "KP",
+    "country_iso_code_3dg": "PRK",
+    "dial_code": 850,
+    "country_currency_3dg": "KPW"
+  },
+  {
+    "country_name": "Northern Mariana Islands",
+    "country_iso_code_2dg": "MP",
+    "country_iso_code_3dg": "MNP",
+    "dial_code": 1670,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Norway",
+    "country_iso_code_2dg": "NO",
+    "country_iso_code_3dg": "NOR",
+    "dial_code": 47,
+    "country_currency_3dg": "NOK"
+  },
+  {
+    "country_name": "Oman",
+    "country_iso_code_2dg": "OM",
+    "country_iso_code_3dg": "OMN",
+    "dial_code": 968,
+    "country_currency_3dg": "OMR"
+  },
+  {
+    "country_name": "Pakistan",
+    "country_iso_code_2dg": "PK",
+    "country_iso_code_3dg": "PAK",
+    "dial_code": 92,
+    "country_currency_3dg": "PKR"
+  },
+  {
+    "country_name": "Palau",
+    "country_iso_code_2dg": "PW",
+    "country_iso_code_3dg": "PLW",
+    "dial_code": 680,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Palestinian Territory",
+    "country_iso_code_2dg": "PS",
+    "country_iso_code_3dg": "PSE",
+    "dial_code": 970,
+    "country_currency_3dg": "ILS"
+  },
+  {
+    "country_name": "Panama",
+    "country_iso_code_2dg": "PA",
+    "country_iso_code_3dg": "PAN",
+    "dial_code": 507,
+    "country_currency_3dg": "PAB"
+  },
+  {
+    "country_name": "Papua New Guinea",
+    "country_iso_code_2dg": "PG",
+    "country_iso_code_3dg": "PNG",
+    "dial_code": 675,
+    "country_currency_3dg": "PGK"
+  },
+  {
+    "country_name": "Paraguay",
+    "country_iso_code_2dg": "PY",
+    "country_iso_code_3dg": "PRY",
+    "dial_code": 595,
+    "country_currency_3dg": "PYG"
+  },
+  {
+    "country_name": "Peru",
+    "country_iso_code_2dg": "PE",
+    "country_iso_code_3dg": "PER",
+    "dial_code": 51,
+    "country_currency_3dg": "PEN"
+  },
+  {
+    "country_name": "Philippines",
+    "country_iso_code_2dg": "PH",
+    "country_iso_code_3dg": "PHL",
+    "dial_code": 63,
+    "country_currency_3dg": "PHP"
+  },
+  {
+    "country_name": "Pitcairn",
+    "country_iso_code_2dg": "PN",
+    "country_iso_code_3dg": "PCN",
+    "dial_code": 870,
+    "country_currency_3dg": "NZD"
+  },
+  {
+    "country_name": "Poland",
+    "country_iso_code_2dg": "PL",
+    "country_iso_code_3dg": "POL",
+    "dial_code": 48,
+    "country_currency_3dg": "PLN"
+  },
+  {
+    "country_name": "Portugal",
+    "country_iso_code_2dg": "PT",
+    "country_iso_code_3dg": "PRT",
+    "dial_code": 351,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Puerto Rico",
+    "country_iso_code_2dg": "PR",
+    "country_iso_code_3dg": "PRI",
+    "dial_code": 1787,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Qatar",
+    "country_iso_code_2dg": "QA",
+    "country_iso_code_3dg": "QAT",
+    "dial_code": 974,
+    "country_currency_3dg": "QAR"
+  },
+  {
+    "country_name": "Republic of the Congo",
+    "country_iso_code_2dg": "CG",
+    "country_iso_code_3dg": "COG",
+    "dial_code": 242,
+    "country_currency_3dg": "XAF"
+  },
+  {
+    "country_name": "Reunion",
+    "country_iso_code_2dg": "RE",
+    "country_iso_code_3dg": "REU",
+    "dial_code": 262,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Romania",
+    "country_iso_code_2dg": "RO",
+    "country_iso_code_3dg": "ROU",
+    "dial_code": 40,
+    "country_currency_3dg": "RON"
+  },
+  {
+    "country_name": "Russia",
+    "country_iso_code_2dg": "RU",
+    "country_iso_code_3dg": "RUS",
+    "dial_code": 7,
+    "country_currency_3dg": "RUB"
+  },
+  {
+    "country_name": "Rwanda",
+    "country_iso_code_2dg": "RW",
+    "country_iso_code_3dg": "RWA",
+    "dial_code": 250,
+    "country_currency_3dg": "RWF"
+  },
+  {
+    "country_name": "Saint Barthelemy",
+    "country_iso_code_2dg": "BL",
+    "country_iso_code_3dg": "BLM",
+    "dial_code": 590,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Saint Helena",
+    "country_iso_code_2dg": "SH",
+    "country_iso_code_3dg": "SHN",
+    "dial_code": 290,
+    "country_currency_3dg": "SHP"
+  },
+  {
+    "country_name": "Saint Kitts and Nevis",
+    "country_iso_code_2dg": "KN",
+    "country_iso_code_3dg": "KNA",
+    "dial_code": 1869,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Saint Lucia",
+    "country_iso_code_2dg": "LC",
+    "country_iso_code_3dg": "LCA",
+    "dial_code": 1758,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Saint Martin",
+    "country_iso_code_2dg": "MF",
+    "country_iso_code_3dg": "MAF",
+    "dial_code": 590,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Saint Pierre and Miquelon",
+    "country_iso_code_2dg": "PM",
+    "country_iso_code_3dg": "SPM",
+    "dial_code": 508,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Saint Vincent and the Grenadines",
+    "country_iso_code_2dg": "VC",
+    "country_iso_code_3dg": "VCT",
+    "dial_code": 1784,
+    "country_currency_3dg": "XCD"
+  },
+  {
+    "country_name": "Samoa",
+    "country_iso_code_2dg": "WS",
+    "country_iso_code_3dg": "WSM",
+    "dial_code": 685,
+    "country_currency_3dg": "WST"
+  },
+  {
+    "country_name": "San Marino",
+    "country_iso_code_2dg": "SM",
+    "country_iso_code_3dg": "SMR",
+    "dial_code": 378,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Sao Tome and Principe",
+    "country_iso_code_2dg": "ST",
+    "country_iso_code_3dg": "STP",
+    "dial_code": 239,
+    "country_currency_3dg": "STD"
+  },
+  {
+    "country_name": "Saudi Arabia",
+    "country_iso_code_2dg": "SA",
+    "country_iso_code_3dg": "SAU",
+    "dial_code": 966,
+    "country_currency_3dg": "SAR"
+  },
+  {
+    "country_name": "Senegal",
+    "country_iso_code_2dg": "SN",
+    "country_iso_code_3dg": "SEN",
+    "dial_code": 221,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Serbia",
+    "country_iso_code_2dg": "RS",
+    "country_iso_code_3dg": "SRB",
+    "dial_code": 381,
+    "country_currency_3dg": "RSD"
+  },
+  {
+    "country_name": "Seychelles",
+    "country_iso_code_2dg": "SC",
+    "country_iso_code_3dg": "SYC",
+    "dial_code": 248,
+    "country_currency_3dg": "SCR"
+  },
+  {
+    "country_name": "Sierra Leone",
+    "country_iso_code_2dg": "SL",
+    "country_iso_code_3dg": "SLE",
+    "dial_code": 232,
+    "country_currency_3dg": "SLL"
+  },
+  {
+    "country_name": "Singapore",
+    "country_iso_code_2dg": "SG",
+    "country_iso_code_3dg": "SGP",
+    "dial_code": 65,
+    "country_currency_3dg": "SGD"
+  },
+  {
+    "country_name": "Sint Maarten",
+    "country_iso_code_2dg": "SX",
+    "country_iso_code_3dg": "SXM",
+    "dial_code": 599,
+    "country_currency_3dg": "ANG"
+  },
+  {
+    "country_name": "Slovakia",
+    "country_iso_code_2dg": "SK",
+    "country_iso_code_3dg": "SVK",
+    "dial_code": 421,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Slovenia",
+    "country_iso_code_2dg": "SI",
+    "country_iso_code_3dg": "SVN",
+    "dial_code": 386,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Solomon Islands",
+    "country_iso_code_2dg": "SB",
+    "country_iso_code_3dg": "SLB",
+    "dial_code": 677,
+    "country_currency_3dg": "SBD"
+  },
+  {
+    "country_name": "Somalia",
+    "country_iso_code_2dg": "SO",
+    "country_iso_code_3dg": "SOM",
+    "dial_code": 252,
+    "country_currency_3dg": "SOS"
+  },
+  {
+    "country_name": "South Africa",
+    "country_iso_code_2dg": "ZA",
+    "country_iso_code_3dg": "ZAF",
+    "dial_code": 27,
+    "country_currency_3dg": "ZAR"
+  },
+  {
+    "country_name": "South Georgia and the South Sandwich Islands",
+    "country_iso_code_2dg": "GS",
+    "country_iso_code_3dg": "SGS",
+    "dial_code": 1,
+    "country_currency_3dg": "GBP"
+  },
+  {
+    "country_name": "South Korea",
+    "country_iso_code_2dg": "KR",
+    "country_iso_code_3dg": "KOR",
+    "dial_code": 82,
+    "country_currency_3dg": "KRW"
+  },
+  {
+    "country_name": "South Sudan",
+    "country_iso_code_2dg": "SS",
+    "country_iso_code_3dg": "SSD",
+    "dial_code": 211,
+    "country_currency_3dg": "SSP"
+  },
+  {
+    "country_name": "Spain",
+    "country_iso_code_2dg": "ES",
+    "country_iso_code_3dg": "ESP",
+    "dial_code": 34,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Sri Lanka",
+    "country_iso_code_2dg": "LK",
+    "country_iso_code_3dg": "LKA",
+    "dial_code": 94,
+    "country_currency_3dg": "LKR"
+  },
+  {
+    "country_name": "Sudan",
+    "country_iso_code_2dg": "SD",
+    "country_iso_code_3dg": "SDN",
+    "dial_code": 249,
+    "country_currency_3dg": "SDG"
+  },
+  {
+    "country_name": "Suriname",
+    "country_iso_code_2dg": "SR",
+    "country_iso_code_3dg": "SUR",
+    "dial_code": 597,
+    "country_currency_3dg": "SRD"
+  },
+  {
+    "country_name": "Svalbard and Jan Mayen",
+    "country_iso_code_2dg": "SJ",
+    "country_iso_code_3dg": "SJM",
+    "dial_code": 47,
+    "country_currency_3dg": "NOK"
+  },
+  {
+    "country_name": "Swaziland",
+    "country_iso_code_2dg": "SZ",
+    "country_iso_code_3dg": "SWZ",
+    "dial_code": 268,
+    "country_currency_3dg": "SZL"
+  },
+  {
+    "country_name": "Sweden",
+    "country_iso_code_2dg": "SE",
+    "country_iso_code_3dg": "SWE",
+    "dial_code": 46,
+    "country_currency_3dg": "SEK"
+  },
+  {
+    "country_name": "Switzerland",
+    "country_iso_code_2dg": "CH",
+    "country_iso_code_3dg": "CHE",
+    "dial_code": 41,
+    "country_currency_3dg": "CHF"
+  },
+  {
+    "country_name": "Syria",
+    "country_iso_code_2dg": "SY",
+    "country_iso_code_3dg": "SYR",
+    "dial_code": 963,
+    "country_currency_3dg": "SYP"
+  },
+  {
+    "country_name": "Taiwan",
+    "country_iso_code_2dg": "TW",
+    "country_iso_code_3dg": "TWN",
+    "dial_code": 886,
+    "country_currency_3dg": "TWD"
+  },
+  {
+    "country_name": "Tajikistan",
+    "country_iso_code_2dg": "TJ",
+    "country_iso_code_3dg": "TJK",
+    "dial_code": 992,
+    "country_currency_3dg": "TJS"
+  },
+  {
+    "country_name": "Tanzania",
+    "country_iso_code_2dg": "TZ",
+    "country_iso_code_3dg": "TZA",
+    "dial_code": 255,
+    "country_currency_3dg": "TZS"
+  },
+  {
+    "country_name": "Thailand",
+    "country_iso_code_2dg": "TH",
+    "country_iso_code_3dg": "THA",
+    "dial_code": 66,
+    "country_currency_3dg": "THB"
+  },
+  {
+    "country_name": "Togo",
+    "country_iso_code_2dg": "TG",
+    "country_iso_code_3dg": "TGO",
+    "dial_code": 228,
+    "country_currency_3dg": "XOF"
+  },
+  {
+    "country_name": "Tokelau",
+    "country_iso_code_2dg": "TK",
+    "country_iso_code_3dg": "TKL",
+    "dial_code": 690,
+    "country_currency_3dg": "NZD"
+  },
+  {
+    "country_name": "Tonga",
+    "country_iso_code_2dg": "TO",
+    "country_iso_code_3dg": "TON",
+    "dial_code": 676,
+    "country_currency_3dg": "TOP"
+  },
+  {
+    "country_name": "Trinidad and Tobago",
+    "country_iso_code_2dg": "TT",
+    "country_iso_code_3dg": "TTO",
+    "dial_code": 1868,
+    "country_currency_3dg": "TTD"
+  },
+  {
+    "country_name": "Tunisia",
+    "country_iso_code_2dg": "TN",
+    "country_iso_code_3dg": "TUN",
+    "dial_code": 216,
+    "country_currency_3dg": "TND"
+  },
+  {
+    "country_name": "Turkey",
+    "country_iso_code_2dg": "TR",
+    "country_iso_code_3dg": "TUR",
+    "dial_code": 90,
+    "country_currency_3dg": "TRY"
+  },
+  {
+    "country_name": "Turkmenistan",
+    "country_iso_code_2dg": "TM",
+    "country_iso_code_3dg": "TKM",
+    "dial_code": 993,
+    "country_currency_3dg": "TMT"
+  },
+  {
+    "country_name": "Turks and Caicos Islands",
+    "country_iso_code_2dg": "TC",
+    "country_iso_code_3dg": "TCA",
+    "dial_code": 1649,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Tuvalu",
+    "country_iso_code_2dg": "TV",
+    "country_iso_code_3dg": "TUV",
+    "dial_code": 688,
+    "country_currency_3dg": "AUD"
+  },
+  {
+    "country_name": "U.S. Virgin Islands",
+    "country_iso_code_2dg": "VI",
+    "country_iso_code_3dg": "VIR",
+    "dial_code": 1340,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Uganda",
+    "country_iso_code_2dg": "UG",
+    "country_iso_code_3dg": "UGA",
+    "dial_code": 256,
+    "country_currency_3dg": "UGX"
+  },
+  {
+    "country_name": "Ukraine",
+    "country_iso_code_2dg": "UA",
+    "country_iso_code_3dg": "UKR",
+    "dial_code": 380,
+    "country_currency_3dg": "UAH"
+  },
+  {
+    "country_name": "United Arab Emirates",
+    "country_iso_code_2dg": "AE",
+    "country_iso_code_3dg": "ARE",
+    "dial_code": 971,
+    "country_currency_3dg": "AED"
+  },
+  {
+    "country_name": "United Kingdom",
+    "country_iso_code_2dg": "GB",
+    "country_iso_code_3dg": "GBR",
+    "dial_code": 44,
+    "country_currency_3dg": "GBP"
+  },
+  {
+    "country_name": "United States",
+    "country_iso_code_2dg": "US",
+    "country_iso_code_3dg": "USA",
+    "dial_code": 1,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "United States Minor Outlying Islands",
+    "country_iso_code_2dg": "UM",
+    "country_iso_code_3dg": "UMI",
+    "dial_code": 1,
+    "country_currency_3dg": "USD"
+  },
+  {
+    "country_name": "Uruguay",
+    "country_iso_code_2dg": "UY",
+    "country_iso_code_3dg": "URY",
+    "dial_code": 598,
+    "country_currency_3dg": "UYU"
+  },
+  {
+    "country_name": "Uzbekistan",
+    "country_iso_code_2dg": "UZ",
+    "country_iso_code_3dg": "UZB",
+    "dial_code": 998,
+    "country_currency_3dg": "UZS"
+  },
+  {
+    "country_name": "Vanuatu",
+    "country_iso_code_2dg": "VU",
+    "country_iso_code_3dg": "VUT",
+    "dial_code": 678,
+    "country_currency_3dg": "VUV"
+  },
+  {
+    "country_name": "Vatican",
+    "country_iso_code_2dg": "VA",
+    "country_iso_code_3dg": "VAT",
+    "dial_code": 379,
+    "country_currency_3dg": "EUR"
+  },
+  {
+    "country_name": "Venezuela",
+    "country_iso_code_2dg": "VE",
+    "country_iso_code_3dg": "VEN",
+    "dial_code": 58,
+    "country_currency_3dg": "VEF"
+  },
+  {
+    "country_name": "Vietnam",
+    "country_iso_code_2dg": "VN",
+    "country_iso_code_3dg": "VNM",
+    "dial_code": 84,
+    "country_currency_3dg": "VND"
+  },
+  {
+    "country_name": "Wallis and Futuna",
+    "country_iso_code_2dg": "WF",
+    "country_iso_code_3dg": "WLF",
+    "dial_code": 681,
+    "country_currency_3dg": "XPF"
+  },
+  {
+    "country_name": "Western Sahara",
+    "country_iso_code_2dg": "EH",
+    "country_iso_code_3dg": "ESH",
+    "dial_code": 212,
+    "country_currency_3dg": "MAD"
+  },
+  {
+    "country_name": "Yemen",
+    "country_iso_code_2dg": "YE",
+    "country_iso_code_3dg": "YEM",
+    "dial_code": 967,
+    "country_currency_3dg": "YER"
+  },
+  {
+    "country_name": "Zambia",
+    "country_iso_code_2dg": "ZM",
+    "country_iso_code_3dg": "ZMB",
+    "dial_code": 260,
+    "country_currency_3dg": "ZMK"
+  },
+  {
+    "country_name": "Zimbabwe",
+    "country_iso_code_2dg": "ZW",
+    "country_iso_code_3dg": "ZWE",
+    "dial_code": 263,
+    "country_currency_3dg": "ZWL"
+  }
+]

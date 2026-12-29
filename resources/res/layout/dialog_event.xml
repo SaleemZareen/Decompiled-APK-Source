@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="@dimen/marginFifteen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"
+        android:layout_marginBottom="@dimen/marginTen">
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+            android:textSize="20sp"
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/marginTen"
+            android:text="Link to an event"
+            android:layout_centerVertical="true"/>
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_dialog_close_dark"
+            android:tint="@color/hk_black"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:orientation="vertical"
+        android:id="@+id/rv_event"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginFifteen">
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textColor="@color/colorPrimaryDark"
+            android:id="@+id/btn_create_new"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/marginTen"
+            android:text="CREATE NEW"
+            android:layout_toLeftOf="@+id/btn_apply"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textColor="@color/colorPrimaryDark"
+            android:id="@+id/btn_apply"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/marginTen"
+            android:text="APPLY"
+            android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+</LinearLayout>

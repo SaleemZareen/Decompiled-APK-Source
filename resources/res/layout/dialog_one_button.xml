@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="@dimen/marginTen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginTop="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"
+        android:layout_marginBottom="@dimen/marginTen">
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/marginFive"
+            android:src="@drawable/ic_dialog_close_dark"
+            android:tint="@color/hk_black"
+            android:layout_marginStart="@dimen/marginFifteen"
+            android:layout_alignParentEnd="true"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+            android:textSize="20sp"
+            android:id="@+id/tv_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/marginTen"
+            android:text="Link to an event"
+            android:maxLines="2"
+            android:layout_toLeftOf="@+id/iv_close"/>
+    </RelativeLayout>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="12sp"
+        android:textColor="@color/hk_grey"
+        android:id="@+id/tv_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"
+        android:text="2112312312313213212312312121212121122121221211212122121212121212122122121212"/>
+    <com.jbs.hk.c.components.GradientButton
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/btn_action"
+        android:paddingTop="@dimen/marginFifteen"
+        android:paddingBottom="@dimen/marginFifteen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginTen"
+        android:text="YES, im interested"
+        android:textAllCaps="true"/>
+</LinearLayout>

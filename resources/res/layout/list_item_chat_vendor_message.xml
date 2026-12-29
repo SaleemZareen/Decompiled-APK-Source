@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/iv_vendor_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginFive"
+        android:src="@drawable/ic_launcher_app"
+        android:layout_centerVertical="true"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textColor="@color/white"
+        android:id="@+id/tv_vendor_message"
+        android:background="@drawable/drawable_set_budget"
+        android:padding="@dimen/paddingTen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hey , your order is confirmed"
+        android:layout_toRightOf="@+id/iv_user_image"
+        android:layout_centerVertical="true"
+        app:backgroundTint="@color/red_focused"/>
+</RelativeLayout>

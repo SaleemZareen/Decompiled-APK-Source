@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/marginFive"
+    android:weightSum="3">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:id="@+id/tv_month"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:text="Jan 2017"
+        android:layout_weight="0.25"/>
+    <ProgressBar
+        android:layout_gravity="center"
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="10dp"
+        android:max="100"
+        android:progress="100"
+        android:progressDrawable="@drawable/progressbar_budget"
+        android:layout_weight="1.75"
+        android:layout_toRightOf="@+id/iv_icon"
+        android:layout_below="@+id/tv_expense"
+        android:elevation="5dp"
+        style="@style/CustomProgressBarHorizontal"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:gravity="end"
+        android:layout_gravity="end"
+        android:id="@+id/tv_budget_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginFive"
+        android:layout_marginRight="@dimen/marginTen"
+        android:text="PKR 500"
+        android:layout_weight="1"/>
+</LinearLayout>

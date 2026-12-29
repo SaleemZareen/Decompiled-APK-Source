@@ -1,0 +1,3950 @@
+/**
+ Export to JSON plugin for PHPMyAdmin
+ @version 0.1
+ */
+
+// Database 'hk_db_400'
+// hk_db_400.core_city
+
+[
+  {
+    "city_id": 1,
+    "city_name": "Abottabad",
+    "city_code": null,
+    "city_dialing_code": "992",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 2,
+    "city_name": "Attock",
+    "city_code": null,
+    "city_dialing_code": "57",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 3,
+    "city_name": "Awaran",
+    "city_code": null,
+    "city_dialing_code": "856",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 4,
+    "city_name": "Badin",
+    "city_code": null,
+    "city_dialing_code": "297",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 5,
+    "city_name": "Bahawalnagar",
+    "city_code": null,
+    "city_dialing_code": "63",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 6,
+    "city_name": "Bahawalpur",
+    "city_code": null,
+    "city_dialing_code": "62",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 7,
+    "city_name": "Bajaur Agency",
+    "city_code": null,
+    "city_dialing_code": "942",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 8,
+    "city_name": "Bannu",
+    "city_code": null,
+    "city_dialing_code": "928",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 9,
+    "city_name": "Barkhan",
+    "city_code": null,
+    "city_dialing_code": "829",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 10,
+    "city_name": "Bhakkar",
+    "city_code": null,
+    "city_dialing_code": "453",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 11,
+    "city_name": "Bolan",
+    "city_code": null,
+    "city_dialing_code": "832",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 12,
+    "city_name": "Buner",
+    "city_code": null,
+    "city_dialing_code": "939",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 13,
+    "city_name": "Chagai",
+    "city_code": null,
+    "city_dialing_code": "825",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 14,
+    "city_name": "Chakwal",
+    "city_code": null,
+    "city_dialing_code": "543",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 15,
+    "city_name": "Chitral",
+    "city_code": null,
+    "city_dialing_code": "943",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 16,
+    "city_name": "D.I.Khan",
+    "city_code": null,
+    "city_dialing_code": "966",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 17,
+    "city_name": "Dadu",
+    "city_code": null,
+    "city_dialing_code": "25",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 18,
+    "city_name": "Dera Bugti",
+    "city_code": null,
+    "city_dialing_code": "835",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 19,
+    "city_name": "Dera Ghazi Khan",
+    "city_code": null,
+    "city_dialing_code": "64",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 20,
+    "city_name": "Dir (lower)",
+    "city_code": null,
+    "city_dialing_code": "945",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 21,
+    "city_name": "Dir (upper)",
+    "city_code": null,
+    "city_dialing_code": "944",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 22,
+    "city_name": "F.R. Lakki Marwat",
+    "city_code": null,
+    "city_dialing_code": "969",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 23,
+    "city_name": "Faisalabad",
+    "city_code": null,
+    "city_dialing_code": "41",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 24,
+    "city_name": "Ghotki",
+    "city_code": null,
+    "city_dialing_code": "723",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 25,
+    "city_name": "Gujranwala",
+    "city_code": null,
+    "city_dialing_code": "55",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 26,
+    "city_name": "Gujrat",
+    "city_code": null,
+    "city_dialing_code": "53",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 27,
+    "city_name": "Gwadar",
+    "city_code": null,
+    "city_dialing_code": "86",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 28,
+    "city_name": "Hafizabad",
+    "city_code": null,
+    "city_dialing_code": "547",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 29,
+    "city_name": "Hangu",
+    "city_code": null,
+    "city_dialing_code": "925",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 30,
+    "city_name": "Haripur",
+    "city_code": null,
+    "city_dialing_code": "995",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 31,
+    "city_name": "Hyderabad",
+    "city_code": null,
+    "city_dialing_code": "22",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 32,
+    "city_name": "Islamabad",
+    "city_code": null,
+    "city_dialing_code": "51",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 33,
+    "city_name": "Jacobabad",
+    "city_code": null,
+    "city_dialing_code": "722",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 34,
+    "city_name": "Jaffarabad",
+    "city_code": null,
+    "city_dialing_code": "838",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 35,
+    "city_name": "Jhal Magsi",
+    "city_code": null,
+    "city_dialing_code": "837",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 36,
+    "city_name": "Jhang",
+    "city_code": null,
+    "city_dialing_code": "47",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 37,
+    "city_name": "Jhelum",
+    "city_code": null,
+    "city_dialing_code": "544",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 38,
+    "city_name": "K. Abdullah",
+    "city_code": null,
+    "city_dialing_code": "826",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 39,
+    "city_name": "Kalat",
+    "city_code": null,
+    "city_dialing_code": "844",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 40,
+    "city_name": "Karachi",
+    "city_code": null,
+    "city_dialing_code": "21",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 41,
+    "city_name": "Karak",
+    "city_code": null,
+    "city_dialing_code": "927",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 42,
+    "city_name": "Kasur",
+    "city_code": null,
+    "city_dialing_code": "49",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 43,
+    "city_name": "Kech",
+    "city_code": null,
+    "city_dialing_code": "852",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 44,
+    "city_name": "Khairpur",
+    "city_code": null,
+    "city_dialing_code": "243",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 45,
+    "city_name": "Khanewal",
+    "city_code": null,
+    "city_dialing_code": "65",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 46,
+    "city_name": "Kharan",
+    "city_code": null,
+    "city_dialing_code": "847",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 47,
+    "city_name": "Khushab",
+    "city_code": null,
+    "city_dialing_code": "454",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 48,
+    "city_name": "Khuzdar",
+    "city_code": null,
+    "city_dialing_code": "848",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 49,
+    "city_name": "Khyber Agency",
+    "city_code": null,
+    "city_dialing_code": "924",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 50,
+    "city_name": "Killa Saifullah",
+    "city_code": null,
+    "city_dialing_code": "823",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 51,
+    "city_name": "Kohat",
+    "city_code": null,
+    "city_dialing_code": "922",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 52,
+    "city_name": "Kohistan",
+    "city_code": null,
+    "city_dialing_code": "998",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 53,
+    "city_name": "Kurram Agency",
+    "city_code": null,
+    "city_dialing_code": "926",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 54,
+    "city_name": "Lahore",
+    "city_code": null,
+    "city_dialing_code": "42",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 55,
+    "city_name": "Larkana",
+    "city_code": null,
+    "city_dialing_code": "74",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 56,
+    "city_name": "Lasbela",
+    "city_code": null,
+    "city_dialing_code": "853",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 57,
+    "city_name": "Layyah",
+    "city_code": null,
+    "city_dialing_code": "606",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 58,
+    "city_name": "Lodhran",
+    "city_code": null,
+    "city_dialing_code": "608",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 59,
+    "city_name": "Loralai",
+    "city_code": null,
+    "city_dialing_code": "824",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 60,
+    "city_name": "Malakand",
+    "city_code": null,
+    "city_dialing_code": "932",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 61,
+    "city_name": "Mandi Bahauddin",
+    "city_code": null,
+    "city_dialing_code": "546",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 62,
+    "city_name": "Mansehra",
+    "city_code": null,
+    "city_dialing_code": "997",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 63,
+    "city_name": "Mardan",
+    "city_code": null,
+    "city_dialing_code": "937",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 64,
+    "city_name": "Mastung",
+    "city_code": null,
+    "city_dialing_code": "843",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 65,
+    "city_name": "Mianwali",
+    "city_code": null,
+    "city_dialing_code": "459",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 66,
+    "city_name": "Mirpur Khas",
+    "city_code": null,
+    "city_dialing_code": "233",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 67,
+    "city_name": "Multan",
+    "city_code": null,
+    "city_dialing_code": "61",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 68,
+    "city_name": "Musakhel",
+    "city_code": null,
+    "city_dialing_code": "828",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 69,
+    "city_name": "Muzaffargarh",
+    "city_code": null,
+    "city_dialing_code": "66",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 70,
+    "city_name": "Narowal",
+    "city_code": null,
+    "city_dialing_code": "542",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 71,
+    "city_name": "Naushero Feroze",
+    "city_code": null,
+    "city_dialing_code": "242",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 72,
+    "city_name": "Nawabshah",
+    "city_code": null,
+    "city_dialing_code": "244",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 73,
+    "city_name": "Nowshera",
+    "city_code": null,
+    "city_dialing_code": "923",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 74,
+    "city_name": "Okara",
+    "city_code": null,
+    "city_dialing_code": "44",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 75,
+    "city_name": "Pakpattan",
+    "city_code": null,
+    "city_dialing_code": "457",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 76,
+    "city_name": "Panjgur",
+    "city_code": null,
+    "city_dialing_code": "855",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 77,
+    "city_name": "Peshawar",
+    "city_code": null,
+    "city_dialing_code": "91",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 78,
+    "city_name": "Quetta",
+    "city_code": null,
+    "city_dialing_code": "81",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 79,
+    "city_name": "Rahim Yar Khan",
+    "city_code": null,
+    "city_dialing_code": "68",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 80,
+    "city_name": "Rajanpur",
+    "city_code": null,
+    "city_dialing_code": "604",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 81,
+    "city_name": "Sahiwal",
+    "city_code": null,
+    "city_dialing_code": "40",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 82,
+    "city_name": "Sanghar",
+    "city_code": null,
+    "city_dialing_code": "235",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 83,
+    "city_name": "Sargodha",
+    "city_code": null,
+    "city_dialing_code": "48",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 84,
+    "city_name": "Shangla",
+    "city_code": null,
+    "city_dialing_code": "996",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 85,
+    "city_name": "Sheikhupura",
+    "city_code": null,
+    "city_dialing_code": "56",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 86,
+    "city_name": "Shikarpur",
+    "city_code": null,
+    "city_dialing_code": "726",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 87,
+    "city_name": "Sialkot",
+    "city_code": null,
+    "city_dialing_code": "52",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 88,
+    "city_name": "Sibi",
+    "city_code": null,
+    "city_dialing_code": "833",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 89,
+    "city_name": "South Waziristan",
+    "city_code": null,
+    "city_dialing_code": "965",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 90,
+    "city_name": "Sukkur",
+    "city_code": null,
+    "city_dialing_code": "71",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 91,
+    "city_name": "Swabi",
+    "city_code": null,
+    "city_dialing_code": "938",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 92,
+    "city_name": "Swat",
+    "city_code": null,
+    "city_dialing_code": "946",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 93,
+    "city_name": "Tank",
+    "city_code": null,
+    "city_dialing_code": "963",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 94,
+    "city_name": "Tharparkar",
+    "city_code": null,
+    "city_dialing_code": "232",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 95,
+    "city_name": "Thatta",
+    "city_code": null,
+    "city_dialing_code": "298",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 96,
+    "city_name": "Toba Tek Singh",
+    "city_code": null,
+    "city_dialing_code": "46",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 97,
+    "city_name": "Umerkot",
+    "city_code": null,
+    "city_dialing_code": "238",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 98,
+    "city_name": "Vehari",
+    "city_code": null,
+    "city_dialing_code": "67",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 99,
+    "city_name": "Zhob",
+    "city_code": null,
+    "city_dialing_code": "822",
+    "sort_order": 1,
+    "country_id": 1,
+    "country_iso_code_2dg": "PK",
+    "active": 1
+  },
+  {
+    "city_id": 100,
+    "city_name": "Abu Dhabi",
+    "city_code": null,
+    "city_dialing_code": "2",
+    "sort_order": 1,
+    "country_id": 2,
+    "country_iso_code_2dg": "AE",
+    "active": 1
+  },
+  {
+    "city_id": 101,
+    "city_name": "Ajman",
+    "city_code": null,
+    "city_dialing_code": "6",
+    "sort_order": 1,
+    "country_id": 2,
+    "country_iso_code_2dg": "AE",
+    "active": 1
+  },
+  {
+    "city_id": 102,
+    "city_name": "Al Ain",
+    "city_code": null,
+    "city_dialing_code": "3",
+    "sort_order": 1,
+    "country_id": 2,
+    "country_iso_code_2dg": "AE",
+    "active": 1
+  },
+  {
+    "city_id": 103,
+    "city_name": "Dubai",
+    "city_code": null,
+    "city_dialing_code": "4",
+    "sort_order": 1,
+    "country_id": 2,
+    "country_iso_code_2dg": "AE",
+    "active": 1
+  },
+  {
+    "city_id": 104,
+    "city_name": "Fujairah",
+    "city_code": null,
+    "city_dialing_code": "9",
+    "sort_order": 1,
+    "country_id": 2,
+    "country_iso_code_2dg": "AE",
+    "active": 1
+  },
+  {
+    "city_id": 105,
+    "city_name": "Ras Al Khaimah",
+    "city_code": null,
+    "city_dialing_code": "7",
+    "sort_order": 1,
+    "country_id": 2,
+    "country_iso_code_2dg": "AE",
+    "active": 1
+  },
+  {
+    "city_id": 106,
+    "city_name": "Aberdeen",
+    "city_code": null,
+    "city_dialing_code": "1224",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 107,
+    "city_name": "Abingdon",
+    "city_code": null,
+    "city_dialing_code": "1235",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 108,
+    "city_name": "Aboyne",
+    "city_code": null,
+    "city_dialing_code": "1339",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 109,
+    "city_name": "Aldershot",
+    "city_code": null,
+    "city_dialing_code": "1252",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 110,
+    "city_name": "Alford (Lincs)",
+    "city_code": null,
+    "city_dialing_code": "1507",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 111,
+    "city_name": "Alloa",
+    "city_code": null,
+    "city_dialing_code": "1259",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 112,
+    "city_name": "Alton",
+    "city_code": null,
+    "city_dialing_code": "1420",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 113,
+    "city_name": "Ammanford",
+    "city_code": null,
+    "city_dialing_code": "1269",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 114,
+    "city_name": "Andover",
+    "city_code": null,
+    "city_dialing_code": "1264",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 115,
+    "city_name": "Annan",
+    "city_code": null,
+    "city_dialing_code": "1461",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 116,
+    "city_name": "Arbroath",
+    "city_code": null,
+    "city_dialing_code": "1241",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 117,
+    "city_name": "Ardrossan",
+    "city_code": null,
+    "city_dialing_code": "1294",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 118,
+    "city_name": "Arrochar",
+    "city_code": null,
+    "city_dialing_code": "1301",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 119,
+    "city_name": "Ascot",
+    "city_code": null,
+    "city_dialing_code": "1276",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 120,
+    "city_name": "Ashbourne",
+    "city_code": null,
+    "city_dialing_code": "1335",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 121,
+    "city_name": "Ashburton",
+    "city_code": null,
+    "city_dialing_code": "1364",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 122,
+    "city_name": "Ashford",
+    "city_code": null,
+    "city_dialing_code": "1233",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 123,
+    "city_name": "Axminster",
+    "city_code": null,
+    "city_dialing_code": "1297",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 124,
+    "city_name": "Aylesbury",
+    "city_code": null,
+    "city_dialing_code": "1296",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 125,
+    "city_name": "Ayr",
+    "city_code": null,
+    "city_dialing_code": "1292",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 126,
+    "city_name": "Banbury",
+    "city_code": null,
+    "city_dialing_code": "1295",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 127,
+    "city_name": "Banchory",
+    "city_code": null,
+    "city_dialing_code": "1330",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 128,
+    "city_name": "Banff",
+    "city_code": null,
+    "city_dialing_code": "1261",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 129,
+    "city_name": "Bangor (N Wales)",
+    "city_code": null,
+    "city_dialing_code": "1248",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 130,
+    "city_name": "Barmouth",
+    "city_code": null,
+    "city_dialing_code": "1341",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 131,
+    "city_name": "Barnsley",
+    "city_code": null,
+    "city_dialing_code": "1226",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 132,
+    "city_name": "Barnstable",
+    "city_code": null,
+    "city_dialing_code": "1271",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 133,
+    "city_name": "Barrow-in-Furness",
+    "city_code": null,
+    "city_dialing_code": "1229",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 134,
+    "city_name": "Barry",
+    "city_code": null,
+    "city_dialing_code": "1446",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 135,
+    "city_name": "Basingstoke",
+    "city_code": null,
+    "city_dialing_code": "1256",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 136,
+    "city_name": "Bath",
+    "city_code": null,
+    "city_dialing_code": "1225",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 137,
+    "city_name": "Bathgate",
+    "city_code": null,
+    "city_dialing_code": "1506",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 138,
+    "city_name": "Bedford",
+    "city_code": null,
+    "city_dialing_code": "1234",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 139,
+    "city_name": "Bellingham",
+    "city_code": null,
+    "city_dialing_code": "1434",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 140,
+    "city_name": "Berwick-on-Tweed",
+    "city_code": null,
+    "city_dialing_code": "1289",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 141,
+    "city_name": "Bewdley",
+    "city_code": null,
+    "city_dialing_code": "1299",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 142,
+    "city_name": "Bideford",
+    "city_code": null,
+    "city_dialing_code": "1237",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 143,
+    "city_name": "Birmingham",
+    "city_code": null,
+    "city_dialing_code": "121",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 144,
+    "city_name": "Bishop Auckland",
+    "city_code": null,
+    "city_dialing_code": "1388",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 145,
+    "city_name": "Bishops Stortford",
+    "city_code": null,
+    "city_dialing_code": "1279",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 146,
+    "city_name": "Blackburn",
+    "city_code": null,
+    "city_dialing_code": "1254",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 147,
+    "city_name": "Blackpool",
+    "city_code": null,
+    "city_dialing_code": "1253",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 148,
+    "city_name": "Blairgowrie",
+    "city_code": null,
+    "city_dialing_code": "1250",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 149,
+    "city_name": "Blandford",
+    "city_code": null,
+    "city_dialing_code": "1258",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 150,
+    "city_name": "Bodmin",
+    "city_code": null,
+    "city_dialing_code": "1208",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 151,
+    "city_name": "Bolton",
+    "city_code": null,
+    "city_dialing_code": "1204",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 152,
+    "city_name": "Boroughbridge",
+    "city_code": null,
+    "city_dialing_code": "1423",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 153,
+    "city_name": "Boston",
+    "city_code": null,
+    "city_dialing_code": "1205",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 154,
+    "city_name": "Bournemouth",
+    "city_code": null,
+    "city_dialing_code": "1202",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 155,
+    "city_name": "Bourton-on-the-Water",
+    "city_code": null,
+    "city_dialing_code": "1451",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 156,
+    "city_name": "Bracknell",
+    "city_code": null,
+    "city_dialing_code": "1344",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 157,
+    "city_name": "Bradford",
+    "city_code": null,
+    "city_dialing_code": "1274",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 158,
+    "city_name": "Braintree",
+    "city_code": null,
+    "city_dialing_code": "1376",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 159,
+    "city_name": "Brechin",
+    "city_code": null,
+    "city_dialing_code": "1356",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 160,
+    "city_name": "Brentwood",
+    "city_code": null,
+    "city_dialing_code": "1277",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 161,
+    "city_name": "Bridgwater",
+    "city_code": null,
+    "city_dialing_code": "1278",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 162,
+    "city_name": "Bridlington",
+    "city_code": null,
+    "city_dialing_code": "1262",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 163,
+    "city_name": "Bridport",
+    "city_code": null,
+    "city_dialing_code": "1308",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 164,
+    "city_name": "Brighton",
+    "city_code": null,
+    "city_dialing_code": "1273",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 165,
+    "city_name": "Bristol",
+    "city_code": null,
+    "city_dialing_code": "117",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 166,
+    "city_name": "Broadford",
+    "city_code": null,
+    "city_dialing_code": "1471",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 167,
+    "city_name": "Brooke",
+    "city_code": null,
+    "city_dialing_code": "1508",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 168,
+    "city_name": "Buckingham",
+    "city_code": null,
+    "city_dialing_code": "1280",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 169,
+    "city_name": "Bude",
+    "city_code": null,
+    "city_dialing_code": "1288",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 170,
+    "city_name": "Budleigh Salterton",
+    "city_code": null,
+    "city_dialing_code": "1395",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 171,
+    "city_name": "Burley",
+    "city_code": null,
+    "city_dialing_code": "1425",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 172,
+    "city_name": "Burnley",
+    "city_code": null,
+    "city_dialing_code": "1282",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 173,
+    "city_name": "Burntwood",
+    "city_code": null,
+    "city_dialing_code": "1543",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 174,
+    "city_name": "Burton-on-Trent",
+    "city_code": null,
+    "city_dialing_code": "1283",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 175,
+    "city_name": "Bury-St-Edmunds",
+    "city_code": null,
+    "city_dialing_code": "1284",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 176,
+    "city_name": "Buxton",
+    "city_code": null,
+    "city_dialing_code": "1298",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 177,
+    "city_name": "Caernarvon",
+    "city_code": null,
+    "city_dialing_code": "1286",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 178,
+    "city_name": "Cambridge",
+    "city_code": null,
+    "city_dialing_code": "1223",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 179,
+    "city_name": "Canterbury",
+    "city_code": null,
+    "city_dialing_code": "1227",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 180,
+    "city_name": "Cardiff",
+    "city_code": null,
+    "city_dialing_code": "29",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 181,
+    "city_name": "Cardigan",
+    "city_code": null,
+    "city_dialing_code": "1239",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 182,
+    "city_name": "Carlisle",
+    "city_code": null,
+    "city_dialing_code": "1228",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 183,
+    "city_name": "Carmarthen",
+    "city_code": null,
+    "city_dialing_code": "1267",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 184,
+    "city_name": "Castle Douglas",
+    "city_code": null,
+    "city_dialing_code": "1556",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 185,
+    "city_name": "Cerne Abbas",
+    "city_code": null,
+    "city_dialing_code": "1300",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 186,
+    "city_name": "Chard",
+    "city_code": null,
+    "city_dialing_code": "1460",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 187,
+    "city_name": "Chelmsford",
+    "city_code": null,
+    "city_dialing_code": "1245",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 188,
+    "city_name": "Cheltenham",
+    "city_code": null,
+    "city_dialing_code": "1242",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 189,
+    "city_name": "Chester",
+    "city_code": null,
+    "city_dialing_code": "1244",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 190,
+    "city_name": "Chesterfield",
+    "city_code": null,
+    "city_dialing_code": "1246",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 191,
+    "city_name": "Chichester",
+    "city_code": null,
+    "city_dialing_code": "1243",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 192,
+    "city_name": "Chippenham",
+    "city_code": null,
+    "city_dialing_code": "1249",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 193,
+    "city_name": "Cirencester",
+    "city_code": null,
+    "city_dialing_code": "1285",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 194,
+    "city_name": "Clacton-on-Sea",
+    "city_code": null,
+    "city_dialing_code": "1255",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 195,
+    "city_name": "Clitheroe",
+    "city_code": null,
+    "city_dialing_code": "1200",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 196,
+    "city_name": "Clynderwen",
+    "city_code": null,
+    "city_dialing_code": "1437",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 197,
+    "city_name": "Coalville",
+    "city_code": null,
+    "city_dialing_code": "1530",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 198,
+    "city_name": "Coatbridge",
+    "city_code": null,
+    "city_dialing_code": "1236",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 199,
+    "city_name": "Colchester",
+    "city_code": null,
+    "city_dialing_code": "1206",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 200,
+    "city_name": "Colwyn Bay",
+    "city_code": null,
+    "city_dialing_code": "1492",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 201,
+    "city_name": "Congleton",
+    "city_code": null,
+    "city_dialing_code": "1260",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 202,
+    "city_name": "Consett",
+    "city_code": null,
+    "city_dialing_code": "1207",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 203,
+    "city_name": "Coppull",
+    "city_code": null,
+    "city_dialing_code": "1257",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 204,
+    "city_name": "Corwen",
+    "city_code": null,
+    "city_dialing_code": "1490",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 205,
+    "city_name": "Coventry",
+    "city_code": null,
+    "city_dialing_code": "24",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 206,
+    "city_name": "Craigellachie",
+    "city_code": null,
+    "city_dialing_code": "1340",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 207,
+    "city_name": "Crediton",
+    "city_code": null,
+    "city_dialing_code": "1363",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 208,
+    "city_name": "Crewe",
+    "city_code": null,
+    "city_dialing_code": "1270",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 209,
+    "city_name": "Cromer",
+    "city_code": null,
+    "city_dialing_code": "1263",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 210,
+    "city_name": "Cumnock",
+    "city_code": null,
+    "city_dialing_code": "1290",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 211,
+    "city_name": "Darlington",
+    "city_code": null,
+    "city_dialing_code": "1325",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 212,
+    "city_name": "Derby",
+    "city_code": null,
+    "city_dialing_code": "1332",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 213,
+    "city_name": "Dereham",
+    "city_code": null,
+    "city_dialing_code": "1362",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 214,
+    "city_name": "Devizes",
+    "city_code": null,
+    "city_dialing_code": "1380",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 215,
+    "city_name": "Dingwall",
+    "city_code": null,
+    "city_dialing_code": "1349",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 216,
+    "city_name": "Diss",
+    "city_code": null,
+    "city_dialing_code": "1379",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 217,
+    "city_name": "Docking",
+    "city_code": null,
+    "city_dialing_code": "1485",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 218,
+    "city_name": "Doddington",
+    "city_code": null,
+    "city_dialing_code": "1354",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 219,
+    "city_name": "Doncaster",
+    "city_code": null,
+    "city_dialing_code": "1302",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 220,
+    "city_name": "Dorchester",
+    "city_code": null,
+    "city_dialing_code": "1305",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 221,
+    "city_name": "Dover",
+    "city_code": null,
+    "city_dialing_code": "1304",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 222,
+    "city_name": "Downham Market",
+    "city_code": null,
+    "city_dialing_code": "1366",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 223,
+    "city_name": "Driffield",
+    "city_code": null,
+    "city_dialing_code": "1377",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 224,
+    "city_name": "Dulverton",
+    "city_code": null,
+    "city_dialing_code": "1398",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 225,
+    "city_name": "Dumbarton",
+    "city_code": null,
+    "city_dialing_code": "1389",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 226,
+    "city_name": "Dumfries",
+    "city_code": null,
+    "city_dialing_code": "1387",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 227,
+    "city_name": "Dunbar",
+    "city_code": null,
+    "city_dialing_code": "1368",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 228,
+    "city_name": "Dundee",
+    "city_code": null,
+    "city_dialing_code": "1382",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 229,
+    "city_name": "Dunfermline",
+    "city_code": null,
+    "city_dialing_code": "1383",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 230,
+    "city_name": "Dunkeld",
+    "city_code": null,
+    "city_dialing_code": "1350",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 231,
+    "city_name": "Dunoon",
+    "city_code": null,
+    "city_dialing_code": "1369",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 232,
+    "city_name": "Duns",
+    "city_code": null,
+    "city_dialing_code": "1361",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 233,
+    "city_name": "Durham",
+    "city_code": null,
+    "city_dialing_code": "191",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 234,
+    "city_name": "Dursley",
+    "city_code": null,
+    "city_dialing_code": "1453",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 235,
+    "city_name": "Easingwold",
+    "city_code": null,
+    "city_dialing_code": "1347",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 236,
+    "city_name": "East Grinstead",
+    "city_code": null,
+    "city_dialing_code": "1342",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 237,
+    "city_name": "East Kilbride",
+    "city_code": null,
+    "city_dialing_code": "1355",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 238,
+    "city_name": "Eastbourne",
+    "city_code": null,
+    "city_dialing_code": "1323",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 239,
+    "city_name": "Edinbane",
+    "city_code": null,
+    "city_dialing_code": "1470",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 240,
+    "city_name": "Edinburgh",
+    "city_code": null,
+    "city_dialing_code": "131",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 241,
+    "city_name": "Elgin",
+    "city_code": null,
+    "city_dialing_code": "1343",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 242,
+    "city_name": "Ellon",
+    "city_code": null,
+    "city_dialing_code": "1358",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 243,
+    "city_name": "Ely",
+    "city_code": null,
+    "city_dialing_code": "1353",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 244,
+    "city_name": "Esher",
+    "city_code": null,
+    "city_dialing_code": "1372",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 245,
+    "city_name": "Exeter",
+    "city_code": null,
+    "city_dialing_code": "1392",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 246,
+    "city_name": "Fakenham",
+    "city_code": null,
+    "city_dialing_code": "1328",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 247,
+    "city_name": "Falkirk",
+    "city_code": null,
+    "city_dialing_code": "1324",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 248,
+    "city_name": "Falmouth",
+    "city_code": null,
+    "city_dialing_code": "1326",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 249,
+    "city_name": "Fareham",
+    "city_code": null,
+    "city_dialing_code": "1329",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 250,
+    "city_name": "Faringdon",
+    "city_code": null,
+    "city_dialing_code": "1367",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 251,
+    "city_name": "Fishguard",
+    "city_code": null,
+    "city_dialing_code": "1348",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 252,
+    "city_name": "Folkestone",
+    "city_code": null,
+    "city_dialing_code": "1303",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 253,
+    "city_name": "Fordoun",
+    "city_code": null,
+    "city_dialing_code": "1561",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 254,
+    "city_name": "Forfar",
+    "city_code": null,
+    "city_dialing_code": "1307",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 255,
+    "city_name": "Forres",
+    "city_code": null,
+    "city_dialing_code": "1309",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 256,
+    "city_name": "Fort Augustus",
+    "city_code": null,
+    "city_dialing_code": "1320",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 257,
+    "city_name": "Fort William",
+    "city_code": null,
+    "city_dialing_code": "1397",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 258,
+    "city_name": "Fortrose",
+    "city_code": null,
+    "city_dialing_code": "1381",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 259,
+    "city_name": "Fraserburgh",
+    "city_code": null,
+    "city_dialing_code": "1346",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 260,
+    "city_name": "Frome",
+    "city_code": null,
+    "city_dialing_code": "1373",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 261,
+    "city_name": "Gainsborough",
+    "city_code": null,
+    "city_dialing_code": "1427",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 262,
+    "city_name": "Gairloch",
+    "city_code": null,
+    "city_dialing_code": "1445",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 263,
+    "city_name": "Girvan",
+    "city_code": null,
+    "city_dialing_code": "1465",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 264,
+    "city_name": "Glasgow",
+    "city_code": null,
+    "city_dialing_code": "141",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 265,
+    "city_name": "Glastonbury",
+    "city_code": null,
+    "city_dialing_code": "1458",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 266,
+    "city_name": "Glenurquhart",
+    "city_code": null,
+    "city_dialing_code": "1456",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 267,
+    "city_name": "Glossop",
+    "city_code": null,
+    "city_dialing_code": "1457",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 268,
+    "city_name": "Gloucester",
+    "city_code": null,
+    "city_dialing_code": "1452",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 269,
+    "city_name": "Golspie",
+    "city_code": null,
+    "city_dialing_code": "1408",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 270,
+    "city_name": "Goole",
+    "city_code": null,
+    "city_dialing_code": "1405",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 271,
+    "city_name": "Grantham",
+    "city_code": null,
+    "city_dialing_code": "1476",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 272,
+    "city_name": "Grantown-on-Spey",
+    "city_code": null,
+    "city_dialing_code": "1479",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 273,
+    "city_name": "Gravesend",
+    "city_code": null,
+    "city_dialing_code": "1474",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 274,
+    "city_name": "Great Dunmow",
+    "city_code": null,
+    "city_dialing_code": "1371",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 275,
+    "city_name": "Great Shefford",
+    "city_code": null,
+    "city_dialing_code": "1488",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 276,
+    "city_name": "Great Yarmouth",
+    "city_code": null,
+    "city_dialing_code": "1493",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 277,
+    "city_name": "Greenock",
+    "city_code": null,
+    "city_dialing_code": "1475",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 278,
+    "city_name": "Grimsby",
+    "city_code": null,
+    "city_dialing_code": "1472",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 279,
+    "city_name": "Guildford",
+    "city_code": null,
+    "city_dialing_code": "1483",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 280,
+    "city_name": "Guisborough",
+    "city_code": null,
+    "city_dialing_code": "1287",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 281,
+    "city_name": "Halifax",
+    "city_code": null,
+    "city_dialing_code": "1422",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 282,
+    "city_name": "Harthill",
+    "city_code": null,
+    "city_dialing_code": "1501",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 283,
+    "city_name": "Hartlepool",
+    "city_code": null,
+    "city_dialing_code": "1429",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 284,
+    "city_name": "Haslemere",
+    "city_code": null,
+    "city_dialing_code": "1428",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 285,
+    "city_name": "Hastings",
+    "city_code": null,
+    "city_dialing_code": "1424",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 286,
+    "city_name": "Hathersage",
+    "city_code": null,
+    "city_dialing_code": "1433",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 287,
+    "city_name": "Haverhill",
+    "city_code": null,
+    "city_dialing_code": "1440",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 288,
+    "city_name": "Hawick",
+    "city_code": null,
+    "city_dialing_code": "1450",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 289,
+    "city_name": "Hay-on-Wye",
+    "city_code": null,
+    "city_dialing_code": "1497",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 290,
+    "city_name": "Haywards Heath",
+    "city_code": null,
+    "city_dialing_code": "1444",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 291,
+    "city_name": "Heathfield",
+    "city_code": null,
+    "city_dialing_code": "1435",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 292,
+    "city_name": "Helensburgh",
+    "city_code": null,
+    "city_dialing_code": "1436",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 293,
+    "city_name": "Helmsdale",
+    "city_code": null,
+    "city_dialing_code": "1431",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 294,
+    "city_name": "Helmsley",
+    "city_code": null,
+    "city_dialing_code": "1439",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 295,
+    "city_name": "Hereford",
+    "city_code": null,
+    "city_dialing_code": "1432",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 296,
+    "city_name": "High Wycombe",
+    "city_code": null,
+    "city_dialing_code": "1494",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 297,
+    "city_name": "Hinckley",
+    "city_code": null,
+    "city_dialing_code": "1455",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 298,
+    "city_name": "Hitchin",
+    "city_code": null,
+    "city_dialing_code": "1462",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 299,
+    "city_name": "Holbeach",
+    "city_code": null,
+    "city_dialing_code": "1406",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 300,
+    "city_name": "Holsworthy",
+    "city_code": null,
+    "city_dialing_code": "1409",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 301,
+    "city_name": "Holyhead",
+    "city_code": null,
+    "city_dialing_code": "1407",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 302,
+    "city_name": "Honington",
+    "city_code": null,
+    "city_dialing_code": "1400",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 303,
+    "city_name": "Honiton",
+    "city_code": null,
+    "city_dialing_code": "1404",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 304,
+    "city_name": "Horsham",
+    "city_code": null,
+    "city_dialing_code": "1403",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 305,
+    "city_name": "Huddersfield",
+    "city_code": null,
+    "city_dialing_code": "1484",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 306,
+    "city_name": "Hull",
+    "city_code": null,
+    "city_dialing_code": "1482",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 307,
+    "city_name": "Huntingdon",
+    "city_code": null,
+    "city_dialing_code": "1480",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 308,
+    "city_name": "Huntly",
+    "city_code": null,
+    "city_dialing_code": "1466",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 309,
+    "city_name": "Insch",
+    "city_code": null,
+    "city_dialing_code": "1464",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 310,
+    "city_name": "Inveraray",
+    "city_code": null,
+    "city_dialing_code": "1499",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 311,
+    "city_name": "Inverness",
+    "city_code": null,
+    "city_dialing_code": "1463",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 312,
+    "city_name": "Inverurie",
+    "city_code": null,
+    "city_dialing_code": "1467",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 313,
+    "city_name": "Ipswich",
+    "city_code": null,
+    "city_dialing_code": "1473",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 314,
+    "city_name": "Johnstone",
+    "city_code": null,
+    "city_dialing_code": "1505",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 315,
+    "city_name": "Keighley",
+    "city_code": null,
+    "city_dialing_code": "1535",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 316,
+    "city_name": "Keith",
+    "city_code": null,
+    "city_dialing_code": "1542",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 317,
+    "city_name": "Kelso",
+    "city_code": null,
+    "city_dialing_code": "1573",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 318,
+    "city_name": "Kendal",
+    "city_code": null,
+    "city_dialing_code": "1539",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 319,
+    "city_name": "Kettering",
+    "city_code": null,
+    "city_dialing_code": "1536",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 320,
+    "city_name": "Killearn",
+    "city_code": null,
+    "city_dialing_code": "1360",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 321,
+    "city_name": "Killin",
+    "city_code": null,
+    "city_dialing_code": "1567",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 322,
+    "city_name": "Killingholme",
+    "city_code": null,
+    "city_dialing_code": "1469",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 323,
+    "city_name": "Kilmarnock",
+    "city_code": null,
+    "city_dialing_code": "1563",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 324,
+    "city_name": "Kings Lynn",
+    "city_code": null,
+    "city_dialing_code": "1553",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 325,
+    "city_name": "Kingsbridge",
+    "city_code": null,
+    "city_dialing_code": "1548",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 326,
+    "city_name": "Kington",
+    "city_code": null,
+    "city_dialing_code": "1544",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 327,
+    "city_name": "Kingussie",
+    "city_code": null,
+    "city_dialing_code": "1540",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 328,
+    "city_name": "Kinross",
+    "city_code": null,
+    "city_dialing_code": "1577",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 329,
+    "city_name": "Kirkcudbright",
+    "city_code": null,
+    "city_dialing_code": "1557",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 330,
+    "city_name": "Kirriemuir",
+    "city_code": null,
+    "city_dialing_code": "1575",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 331,
+    "city_name": "Knebworth",
+    "city_code": null,
+    "city_dialing_code": "1438",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 332,
+    "city_name": "Knighton",
+    "city_code": null,
+    "city_dialing_code": "1547",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 333,
+    "city_name": "Knutsford",
+    "city_code": null,
+    "city_dialing_code": "1565",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 334,
+    "city_name": "Ladybank",
+    "city_code": null,
+    "city_dialing_code": "1337",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 335,
+    "city_name": "Laggan",
+    "city_code": null,
+    "city_dialing_code": "1528",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 336,
+    "city_name": "Lairg",
+    "city_code": null,
+    "city_dialing_code": "1549",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 337,
+    "city_name": "Lampeter",
+    "city_code": null,
+    "city_dialing_code": "1570",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 338,
+    "city_name": "Lanark",
+    "city_code": null,
+    "city_dialing_code": "1555",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 339,
+    "city_name": "Lancaster",
+    "city_code": null,
+    "city_dialing_code": "1524",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 340,
+    "city_name": "Lapworth",
+    "city_code": null,
+    "city_dialing_code": "1564",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 341,
+    "city_name": "Lauder",
+    "city_code": null,
+    "city_dialing_code": "1578",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 342,
+    "city_name": "Launceston",
+    "city_code": null,
+    "city_dialing_code": "1566",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 343,
+    "city_name": "Leeds",
+    "city_code": null,
+    "city_dialing_code": "113",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 344,
+    "city_name": "Leicester",
+    "city_code": null,
+    "city_dialing_code": "116",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 345,
+    "city_name": "Leighton Buzzard",
+    "city_code": null,
+    "city_dialing_code": "1525",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 346,
+    "city_name": "Leominster",
+    "city_code": null,
+    "city_dialing_code": "1568",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 347,
+    "city_name": "Lincoln",
+    "city_code": null,
+    "city_dialing_code": "1522",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 348,
+    "city_name": "Liverpool",
+    "city_code": null,
+    "city_dialing_code": "151",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 349,
+    "city_name": "Llanarth",
+    "city_code": null,
+    "city_dialing_code": "1545",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 350,
+    "city_name": "Llandeilo",
+    "city_code": null,
+    "city_dialing_code": "1558",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 351,
+    "city_name": "Llandovery",
+    "city_code": null,
+    "city_dialing_code": "1550",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 352,
+    "city_name": "Llandyssul",
+    "city_code": null,
+    "city_dialing_code": "1559",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 353,
+    "city_name": "Llanelli",
+    "city_code": null,
+    "city_dialing_code": "1554",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 354,
+    "city_name": "Lochcarron",
+    "city_code": null,
+    "city_dialing_code": "1520",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 355,
+    "city_name": "Lochgilphead",
+    "city_code": null,
+    "city_dialing_code": "1546",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 356,
+    "city_name": "Lochinver",
+    "city_code": null,
+    "city_dialing_code": "1571",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 357,
+    "city_name": "Lockerbie",
+    "city_code": null,
+    "city_dialing_code": "1576",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 358,
+    "city_name": "London",
+    "city_code": null,
+    "city_dialing_code": "20",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 359,
+    "city_name": "Looe",
+    "city_code": null,
+    "city_dialing_code": "1503",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 360,
+    "city_name": "Loughborough",
+    "city_code": null,
+    "city_dialing_code": "1509",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 361,
+    "city_name": "Lowestoft",
+    "city_code": null,
+    "city_dialing_code": "1502",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 362,
+    "city_name": "Manchester",
+    "city_code": null,
+    "city_dialing_code": "161",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 363,
+    "city_name": "Market Weighton",
+    "city_code": null,
+    "city_dialing_code": "1430",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 364,
+    "city_name": "Markyate",
+    "city_code": null,
+    "city_dialing_code": "1442",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 365,
+    "city_name": "Martin",
+    "city_code": null,
+    "city_dialing_code": "1526",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 366,
+    "city_name": "Mold",
+    "city_code": null,
+    "city_dialing_code": "1352",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 367,
+    "city_name": "Moscow",
+    "city_code": null,
+    "city_dialing_code": "1560",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 368,
+    "city_name": "Nettlebed",
+    "city_code": null,
+    "city_dialing_code": "1491",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 369,
+    "city_name": "Newdigate",
+    "city_code": null,
+    "city_dialing_code": "1293",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 370,
+    "city_name": "Northern Ireland",
+    "city_code": null,
+    "city_dialing_code": "28",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 371,
+    "city_name": "Nottingham",
+    "city_code": null,
+    "city_dialing_code": "115",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 372,
+    "city_name": "Oakham",
+    "city_code": null,
+    "city_dialing_code": "1572",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 373,
+    "city_name": "Pakenham",
+    "city_code": null,
+    "city_dialing_code": "1359",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 374,
+    "city_name": "Peat Inn",
+    "city_code": null,
+    "city_dialing_code": "1333",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 375,
+    "city_name": "Pontypool",
+    "city_code": null,
+    "city_dialing_code": "1495",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 376,
+    "city_name": "Pontypridd",
+    "city_code": null,
+    "city_dialing_code": "1443",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 377,
+    "city_name": "Port Ellen",
+    "city_code": null,
+    "city_dialing_code": "1496",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 378,
+    "city_name": "Portree",
+    "city_code": null,
+    "city_dialing_code": "1478",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 379,
+    "city_name": "Portsmouth",
+    "city_code": null,
+    "city_dialing_code": "23",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 380,
+    "city_name": "Rangeworthy",
+    "city_code": null,
+    "city_dialing_code": "1454",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 381,
+    "city_name": "Reading",
+    "city_code": null,
+    "city_dialing_code": "118",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 382,
+    "city_name": "Redditch",
+    "city_code": null,
+    "city_dialing_code": "1527",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 383,
+    "city_name": "Redruth",
+    "city_code": null,
+    "city_dialing_code": "1209",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 384,
+    "city_name": "Sheffield",
+    "city_code": null,
+    "city_dialing_code": "114",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 385,
+    "city_name": "Shirenewton",
+    "city_code": null,
+    "city_dialing_code": "1291",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 386,
+    "city_name": "Shottisham",
+    "city_code": null,
+    "city_dialing_code": "1394",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 387,
+    "city_name": "Sleaford",
+    "city_code": null,
+    "city_dialing_code": "1529",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 388,
+    "city_name": "Stanford-le-Hope",
+    "city_code": null,
+    "city_dialing_code": "1268",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 389,
+    "city_name": "Stonehaven",
+    "city_code": null,
+    "city_dialing_code": "1569",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 390,
+    "city_name": "Stourbridge",
+    "city_code": null,
+    "city_dialing_code": "1384",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 391,
+    "city_name": "Stowmarket",
+    "city_code": null,
+    "city_dialing_code": "1449",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 392,
+    "city_name": "Swanley",
+    "city_code": null,
+    "city_dialing_code": "1322",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 393,
+    "city_name": "Warboys",
+    "city_code": null,
+    "city_dialing_code": "1487",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  },
+  {
+    "city_id": 394,
+    "city_name": "Weedon",
+    "city_code": null,
+    "city_dialing_code": "1327",
+    "sort_order": 1,
+    "country_id": 3,
+    "country_iso_code_2dg": "GB",
+    "active": 1
+  }
+]

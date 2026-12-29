@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="@dimen/marginTwenty"
+    android:layout_marginRight="@dimen/paddingTwenty">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+        android:textSize="19sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Person"/>
+    <EditText
+        android:background="@drawable/round_corners_events"
+        android:padding="@dimen/paddingTen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"
+        android:hint="Search"
+        android:drawableLeft="@drawable/ic_search_black_24dp"
+        android:drawablePadding="@dimen/marginFive"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="17sp"
+        android:textColor="@color/hk_grey"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginFive"
+        android:text="Your friend on Hysab Kytab"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_person"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.jbs.hk.c.components.GradientButton
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:id="@+id/btn_add_custom"
+            android:paddingTop="@dimen/marginFifteen"
+            android:paddingBottom="@dimen/marginFifteen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/marginTen"
+            android:text="CREATE CUSTOM"
+            android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+</LinearLayout>

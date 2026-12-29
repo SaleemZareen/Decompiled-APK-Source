@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="15sp"
+    android:textColor="@color/hk_black"
+    android:gravity="left"
+    android:paddingLeft="@dimen/marginFive"
+    android:paddingRight="@dimen/marginFive"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/marginFive"/>

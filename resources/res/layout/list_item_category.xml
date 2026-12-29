@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/ll_main"
+    android:background="@color/white"
+    android:padding="@dimen/marginTen"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/marginTen">
+    <ImageView
+        android:id="@+id/iv_category_image"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:src="@drawable/ic_person_black_24dp"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:layout_gravity="center_vertical"
+        android:id="@+id/tv_category_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTwenty"
+        android:text="Professional"
+        android:layout_toLeftOf="@+id/iv_visible"
+        android:layout_toRightOf="@+id/iv_category_image"
+        android:layout_centerVertical="true"/>
+    <ImageView
+        android:layout_gravity="end"
+        android:id="@+id/iv_visible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_remove_red_eye_black_24dp"
+        android:tint="@color/hk_black"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"/>
+</RelativeLayout>

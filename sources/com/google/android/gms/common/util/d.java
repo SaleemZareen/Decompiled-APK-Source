@@ -1,0 +1,7 @@
+package com.google.android.gms.common.util;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-basement@@18.2.0 */
+/* JADX INFO: loaded from: classes.dex */
+public interface d<T, U> {
+    void a(T t, U u);
+}

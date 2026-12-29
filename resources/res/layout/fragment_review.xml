@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/marginTen"
+    app:cardCornerRadius="4dp">
+    <RelativeLayout
+        android:padding="@dimen/marginTen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/iv_person_logo"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/profile_img_placeholder"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:id="@+id/tv_deal_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFive"
+            android:layout_marginBottom="@dimen/marginFive"
+            android:text="France authentic jersey"
+            android:layout_toRightOf="@+id/iv_person_logo"/>
+        <RatingBar
+            android:id="@+id/rating_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFive"
+            android:isIndicator="false"
+            android:layout_toRightOf="@+id/iv_person_logo"
+            android:layout_below="@+id/tv_deal_name"
+            style="@style/Widget.AppCompat.RatingBar.Small"/>
+        <View
+            android:id="@+id/view"
+            android:background="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/marginTen"
+            android:layout_below="@+id/iv_person_logo"/>
+        <EditText
+            android:textSize="12sp"
+            android:id="@+id/et_review"
+            android:background="@color/transparent"
+            android:paddingTop="@dimen/marginTen"
+            android:paddingBottom="@dimen/marginTen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/marginFifteen"
+            android:hint="Tell us what you think about this product"
+            android:layout_below="@+id/view"/>
+        <com.jbs.hk.c.components.GradientButton
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:id="@+id/btn_add_review"
+            android:paddingTop="@dimen/marginFifteen"
+            android:paddingBottom="@dimen/marginFifteen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SUBMIT YOUR REVIEW"
+            android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

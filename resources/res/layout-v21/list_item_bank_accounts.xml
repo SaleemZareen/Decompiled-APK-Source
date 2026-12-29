@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/ll_main"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/marginTen"
+    android:layout_marginRight="@dimen/marginTen"
+    android:layout_marginBottom="@dimen/marginTen">
+    <LinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen"
+        android:layout_marginBottom="@dimen/marginTen">
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/iv_account"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/marginFive"
+            android:src="@drawable/hbl_bank"
+            android:layout_centerInParent="true"
+            android:backgroundTint="@color/white"
+            app:backgroundTint="@color/white"
+            app:borderWidth="0dp"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:gravity="center"
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="100dp"
+            android:text="Bank Al-Habib"
+            android:maxLines="2"/>
+    </LinearLayout>
+</LinearLayout>

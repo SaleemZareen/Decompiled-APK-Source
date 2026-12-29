@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/tv_price_asc"
+        android:title="Amount (Ascending)"
+        android:contentDescription="vchamount"
+        app:actionViewClass="com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular"/>
+    <item
+        android:id="@+id/tv_price_dsc"
+        android:title="Amount (Descending)"
+        android:contentDescription="vchamount desc"
+        app:actionViewClass="com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular"/>
+</menu>

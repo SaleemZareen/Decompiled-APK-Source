@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="60dp"
+    android:minHeight="60dp"
+    android:updatePeriodMillis="5000"
+    android:initialLayout="@layout/layout_expense_widget_small"
+    android:previewImage="@drawable/app_widget_small"
+    android:widgetCategory="keyguard|home_screen"/>

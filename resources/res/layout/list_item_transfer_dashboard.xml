@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/marginTwenty"
+    android:weightSum="3">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:layout_gravity="center_vertical"
+        android:id="@+id/tv_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Eating out"
+        android:layout_weight="0.75"/>
+    <ProgressBar
+        android:layout_gravity="center_vertical"
+        android:id="@+id/progressBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginRight="@dimen/marginTen"
+        android:progress="50"
+        android:progressDrawable="@drawable/progressbar"
+        android:layout_weight="1.5"
+        android:layout_toLeftOf="@+id/tv_amount"
+        android:layout_toRightOf="@+id/tv_name"
+        android:layout_centerVertical="true"
+        style="@style/CustomProgressBarHorizontal"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="13sp"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/tv_amount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Rs 300/5000000"
+        android:layout_weight="0.75"
+        android:layout_alignParentEnd="true"/>
+</LinearLayout>

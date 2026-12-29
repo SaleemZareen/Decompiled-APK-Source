@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/white"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/marginTen">
+    <com.jbs.hk.c.components.CustomImageView
+        android:id="@+id/iv_flyer_image"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/placeholder"
+        android:scaleType="fitXY"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:id="@+id/tv_flyer_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginFifteen"
+        android:layout_marginTop="@dimen/marginTen"
+        android:text="Carrefour"
+        android:layout_below="@+id/iv_flyer_image"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textColor="@color/hk_grey"
+        android:id="@+id/tv_flyer_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginFifteen"
+        android:layout_marginTop="@dimen/marginFive"
+        android:layout_marginBottom="@dimen/marginTen"
+        android:text="Expires in 3 day"
+        android:layout_below="@+id/tv_flyer_name"/>
+</RelativeLayout>

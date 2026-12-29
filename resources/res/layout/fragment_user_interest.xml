@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+        android:textSize="22sp"
+        android:layout_gravity="center"
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTwenty"
+        android:layout_marginRight="@dimen/marginTwenty"
+        android:text="Let us know your interest"
+        android:layout_centerHorizontal="true"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textColor="@color/hk_grey"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/tv_detail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTwenty"
+        android:layout_marginRight="@dimen/marginTwenty"
+        android:text="Tap on the tags below and share your interests with us to get the best deals and offers personalized for you. "
+        android:layout_below="@+id/tv_title"
+        android:layout_centerHorizontal="true"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_user_interest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTwenty"
+        android:layout_marginTop="@dimen/marginTwenty"
+        android:layout_marginRight="@dimen/marginTwenty"
+        android:layout_above="@+id/progress"
+        android:layout_below="@+id/tv_detail"/>
+    <com.jbs.hk.c.components.GradientButton
+        android:textColor="@color/white"
+        android:gravity="center_horizontal"
+        android:id="@+id/btn_next"
+        android:paddingTop="@dimen/marginFifteen"
+        android:paddingBottom="@dimen/marginFifteen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginFifteen"
+        android:layout_marginRight="@dimen/marginFifteen"
+        android:layout_marginBottom="@dimen/marginTen"
+        android:text="NEXT"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

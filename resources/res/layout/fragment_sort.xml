@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="@dimen/marginFifteen"
+    android:layout_marginTop="@dimen/marginFifteen"
+    android:layout_marginRight="@dimen/marginFifteen">
+    <RelativeLayout
+        android:id="@+id/rl_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTwenty"
+        android:layout_marginRight="@dimen/marginTen"
+        android:layout_marginBottom="@dimen/marginTwenty">
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratBold
+            android:textSize="20sp"
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/marginTen"
+            android:text="Sort by"
+            android:layout_centerVertical="true"/>
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_dialog_close_dark"
+            android:tint="@color/hk_black"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+    <RadioGroup
+        android:orientation="vertical"
+        android:id="@+id/rg_sort_by"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/marginFifteen"
+        android:layout_below="@+id/rl_title">
+        <RadioButton
+            android:textSize="16sp"
+            android:id="@+id/tv_price_asc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/marginTen"
+            android:checked="true"
+            android:text="Amount (Ascending)"
+            android:contentDescription="vchamount"/>
+        <View
+            android:background="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/marginTen"/>
+        <RadioButton
+            android:textSize="16sp"
+            android:id="@+id/tv_price_dsc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/marginTen"
+            android:text="Amount (Descending)"
+            android:contentDescription="vchamount desc"/>
+        <View
+            android:textSize="16sp"
+            android:background="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/marginTen"/>
+        <RadioButton
+            android:textSize="16sp"
+            android:id="@+id/tv_date_asc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/marginTen"
+            android:text="Date Added (Ascending)"
+            android:contentDescription="vchyear ,month ,vchday "/>
+        <View
+            android:background="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/marginTen"/>
+        <RadioButton
+            android:textSize="16sp"
+            android:id="@+id/tv_date_dsc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/marginTen"
+            android:text="Date Added (Descending)"
+            android:contentDescription="vchyear desc,month DESC,vchday desc"/>
+    </RadioGroup>
+</RelativeLayout>

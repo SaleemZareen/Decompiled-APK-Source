@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:id="@+id/rl_bank_details"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginTen"
+        android:layout_marginTop="@dimen/marginFive"
+        android:layout_marginRight="@dimen/marginTen">
+        <ImageView
+            android:id="@+id/iv_bank_logo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFive"
+            android:src="@drawable/ic_account_balance_wallet_black_24dp"
+            android:tint="@color/hk_black"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:gravity="start|center_vertical"
+            android:id="@+id/tv_bank_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/marginFive"
+            android:layout_marginRight="@dimen/marginFive"
+            android:text="Habib Bank Limited"
+            android:layout_toLeftOf="@+id/cb"
+            android:layout_toRightOf="@+id/iv_bank_logo"
+            android:layout_alignTop="@+id/iv_bank_logo"
+            android:layout_alignBottom="@+id/iv_bank_logo"/>
+        <CheckBox
+            android:id="@+id/cb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/marginFive"
+            android:layout_alignTop="@+id/iv_bank_logo"
+            android:layout_alignBottom="@+id/iv_bank_logo"
+            android:layout_alignParentEnd="true"/>
+        <EditText
+            android:textSize="12sp"
+            android:id="@+id/et_initial_amount"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/marginTen"
+            android:hint="Initial amount"
+            android:layout_toRightOf="@+id/iv_bank_logo"
+            android:layout_below="@+id/iv_bank_logo"/>
+    </RelativeLayout>
+</RelativeLayout>

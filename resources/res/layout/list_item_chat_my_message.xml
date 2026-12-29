@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/iv_user_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marginFive"
+        android:src="@drawable/ic_launcher_app"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"/>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textColor="@color/white"
+        android:id="@+id/tv_user_message"
+        android:background="@drawable/drawable_set_budget"
+        android:padding="@dimen/paddingTen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hi, I&apos;m waiting for my order"
+        android:layout_toLeftOf="@+id/iv_user_image"
+        android:layout_centerVertical="true"
+        app:backgroundTint="@color/hk_green"/>
+</RelativeLayout>

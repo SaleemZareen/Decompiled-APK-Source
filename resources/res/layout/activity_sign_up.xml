@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:id="@+id/ll_toolbar"
+        android:background="@color/background_color"
+        android:padding="@dimen/paddingFive"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTen">
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@+id/iv_back"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_keyboard_arrow_left_black_24dp"/>
+        <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+            android:textSize="19sp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@+id/toolbar_title"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phone Verification"/>
+    </LinearLayout>
+    <com.jbs.hk.c.components.CustomViewPager
+        android:id="@+id/viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginTwenty"
+        android:layout_marginBottom="@dimen/marginFive"
+        android:layout_above="@+id/progress"
+        android:layout_below="@+id/ll_toolbar"/>
+</RelativeLayout>

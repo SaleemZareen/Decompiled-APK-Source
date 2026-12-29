@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_gravity="center"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_margin="@dimen/marginFive">
+        <RelativeLayout
+            android:id="@+id/rl_background_stroke"
+            android:background="@drawable/circular_background"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <RelativeLayout
+            android:id="@+id/rl_background_solid"
+            android:background="@drawable/circular_background_solid"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <ImageView
+            android:id="@+id/iv_category"
+            android:padding="@dimen/paddingTen"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@mipmap/ic_launcher"
+            android:tint="@color/hk_grey"
+            android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <com.jbs.hk.c.components.custom_fonts.CustomTextViewMontserratRegular
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/tv_category"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/marginTen"
+        android:text="Category name"/>
+</LinearLayout>
